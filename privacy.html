@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隐私政策 · BT 外设 Pro</title>
+  <meta name="description" content="BT 外设 Pro 隐私政策：100% 本地离线通信、零数据收集、零第三方追踪，逐项透明说明全部系统权限、后台模式与 Apple 隐私清单。">
+  <link rel="icon" type="image/png" href="./assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./i18n.js"></script>
+</head>
+<body
+  data-title-zh="隐私政策 · BT 外设 Pro"
+  data-title-en="Privacy Policy · BT Devices Pro"
+  data-desc-zh="BT 外设 Pro 隐私政策：零数据收集、零第三方追踪、纯本地蓝牙与加密局域网通信。"
+  data-desc-en="Privacy Policy for BT Devices Pro: zero data collection, zero third-party tracking, 100% local Bluetooth and encrypted LAN communication."
+>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <img class="app-icon-ios app-icon-ios-sm" src="./assets/app-icon-pro.png" alt="" width="32" height="32">
+        <span data-lang="zh">BT 外设 Pro</span>
+        <span data-lang="en">BT Devices Pro</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="./index.html">
+          <span data-lang="zh">首页与下载</span>
+          <span data-lang="en">Home &amp; Downloads</span>
+        </a>
+        <a href="./privacy.html" aria-current="page">
+          <span data-lang="zh">隐私政策</span>
+          <span data-lang="en">Privacy</span>
+        </a>
+        <a href="./support.html">
+          <span data-lang="zh">技术支持</span>
+          <span data-lang="en">Support</span>
+        </a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="segmented" role="group" aria-label="Language">
+          <button type="button" data-set-lang="zh" aria-pressed="true">中文</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-btn" data-theme-toggle>◐ 跟随系统</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero hero-compact">
+      <div class="badge-row">
+        <span class="badge badge-green">
+          <span data-lang="zh">App Privacy：不收集任何数据</span>
+          <span data-lang="en">App Privacy: Data Not Collected</span>
+        </span>
+        <span class="badge badge-blue">
+          <span data-lang="zh">更新于 2026 年 12 月</span>
+          <span data-lang="en">Updated Dec 2026</span>
+        </span>
+      </div>
+      <h1>
+        <span data-lang="zh">隐私政策</span>
+        <span data-lang="en">Privacy Policy</span>
+      </h1>
+      <p class="hero-subtitle">
+        <span data-lang="zh">适用于 <strong>BT 外设 Pro</strong>（iOS / iPadOS，Bundle ID: <code>io.github.weivea.bluetooth-devices</code>）及其配套的 <strong>macOS / Windows 桌面伴侣</strong>。</span>
+        <span data-lang="en">Applies to <strong>BT Devices Pro</strong> for iOS / iPadOS (Bundle ID: <code>io.github.weivea.bluetooth-devices</code>) and its optional <strong>macOS / Windows Desktop Companions</strong>.</span>
+      </p>
+    </section>
+
+    <div class="callout callout-success">
+      <div class="callout-title">
+        <span data-lang="zh">核心隐私承诺：100% 本地通信 · 零数据收集 · 零第三方追踪</span>
+        <span data-lang="en">Core Privacy Promise: 100% Local Communication · Zero Data Collection · Zero Third-Party Tracking</span>
+      </div>
+      <p>
+        <span data-lang="zh">我们不运营任何收集用户数据的云端服务器，不需要注册账号，不接入任何广告、统计分析或第三方追踪 SDK。你的按键、指针、语音听写、无线音频流、相机画面与互传文件均仅在你的移动设备与你自主配对的本地电脑之间传输。</span>
+        <span data-lang="en">We operate no cloud servers that collect user data, require no accounts, and embed zero advertising, analytics, or third-party tracking SDKs. Every keystroke, pointer move, dictation, audio stream, photo, and file stays strictly between your iOS/iPadOS device and your own paired computer.</span>
+      </p>
+    </div>
+
+    <article class="prose">
+      <h2>
+        <span data-lang="zh">1. 我们收集哪些数据？</span>
+        <span data-lang="en">1. What Data Do We Collect?</span>
+      </h2>
+      <p data-lang="zh"><strong>不收集任何个人数据。</strong></p>
+      <p data-lang="en"><strong>None. We do not collect any personal data.</strong></p>
+      <ul>
+        <li>
+          <span data-lang="zh"><strong>零云端上传</strong>：按键内容、触控轨迹、设备标识符、IP 地址、音频流、拍照内容、剪贴板与使用记录均不会被上传至开发者或任何第三方服务器。</span>
+          <span data-lang="en"><strong>Zero Cloud Upload</strong>: Keystrokes, trackpad gestures, device identifiers, IP addresses, audio streams, camera captures, clipboard items, and usage telemetry are never sent to the developer or third parties.</span>
+        </li>
+        <li>
+          <span data-lang="zh"><strong>零第三方 SDK</strong>：仅使用 Apple 原生系统框架构建，<code>NSPrivacyTracking</code> 明确声明为 <code>false</code>。</span>
+          <span data-lang="en"><strong>Zero Third-Party SDKs</strong>: Built exclusively on native Apple frameworks with <code>NSPrivacyTracking</code> explicitly set to <code>false</code>.</span>
+        </li>
+        <li>
+          <span data-lang="zh"><strong>只读 App Store 版本更新检测</strong>：应用仅向 Apple 官方 App Store Lookup 接口（<code>https://itunes.apple.com/lookup</code>）发送只读版本号与更新日志查询（每 24 小时最多自动检查一次，或在你手动点击「检查更新」时触发），仅传递应用 Bundle ID 与商店地区代码，绝不上传任何设备标识或个人数据。</span>
+          <span data-lang="en"><strong>Read-Only App Store Update Check</strong>: The app queries Apple's official App Store Lookup endpoint (<code>https://itunes.apple.com/lookup</code>) at most once every 24 hours automatically or when you manually tap Check for Updates, requesting read-only version &amp; release notes using only the app Bundle ID and storefront country code — never any device identifier or personal data.</span>
+        </li>
+      </ul>
+
+      <h2>
+        <span data-lang="zh">2. 系统权限透明说明</span>
+        <span data-lang="en">2. System Permissions Transparency</span>
+      </h2>
+      <p>
+        <span data-lang="zh">以下全部权限均严格按需申请，且仅在你主动使用对应本地功能时工作：</span>
+        <span data-lang="en">Each permission below is requested strictly on demand and used solely for its corresponding local feature:</span>
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th><span data-lang="zh">系统权限</span><span data-lang="en">Permission</span></th>
+              <th><span data-lang="zh">具体用途与隐私保护</span><span data-lang="en">Purpose &amp; Safeguards</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <strong><span data-lang="zh">蓝牙</span><span data-lang="en">Bluetooth</span></strong><br>
+                <code>NSBluetoothAlwaysUsageDescription</code>
+              </td>
+              <td>
+                <span data-lang="zh">作为标准 BLE HID over GATT（HOGP）无线键盘、触控板、体感空鼠、演示遥控器与游戏手柄直连你配对的主机；绝不用于定位或周围信标追踪。</span>
+                <span data-lang="en">Operates as a standard BLE HID over GATT (HOGP) keyboard, trackpad, air mouse, presenter, and gamepad for your paired hosts. Never used for location tracking or beacon scanning.</span>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong><span data-lang="zh">局域网与 Bonjour</span><span data-lang="en">Local Network &amp; Bonjour</span></strong><br>
+                <code>NSLocalNetworkUsageDescription</code><br>
+                <code>_btdevices._tcp</code>
+              </td>
+              <td>
+                <span data-lang="zh">通过局域网 Wi-Fi、Type-C USB 或 AWDL 点对点通道发现并连接你配对的桌面伴侣。通信全程采用 TLS 1.3 双向证书钉扎（mTLS）与 X25519 / AES-256-GCM 加密，拒绝未配对设备接入。</span>
+                <span data-lang="en">Discovers and connects exclusively to your paired Desktop Companion over LAN Wi-Fi, USB, or AWDL, secured end-to-end with pinned TLS 1.3 mTLS and X25519 / AES-256-GCM.</span>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong><span data-lang="zh">相机</span><span data-lang="en">Camera</span></strong><br>
+                <code>NSCameraUsageDescription</code>
+              </td>
+              <td>
+                <span data-lang="zh">仅在你主动触发时用于扫描电脑伴侣配对二维码（本地解析）、拍照/文档扫描端侧 OCR 识字直发电脑，或录制视频直传配对电脑；影像绝不上传云端。</span>
+                <span data-lang="en">Activated only when you explicitly scan a Companion pairing QR code locally, capture photos or scan documents with on-device OCR for your paired computer, or record video sent directly to your paired computer.</span>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong><span data-lang="zh">麦克风</span><span data-lang="en">Microphone</span></strong><br>
+                <code>NSMicrophoneUsageDescription</code>
+              </td>
+              <td>
+                <span data-lang="zh">仅在你主动开启无线麦克风桥接、录制语音备忘或录视频发往电脑时使用，且受桌面端「允许手机端接管音频」总开关双重门控；开启期间会在灵动岛/锁屏清晰提示，关闭或断线后立即停止，绝不静默采集。</span>
+                <span data-lang="en">Active only when you enable the Wireless Microphone bridge, record a voice memo, or capture video for your computer, additionally gated by the desktop host's master audio switch. Live Activity clearly indicates active audio; never records passively.</span>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong><span data-lang="zh">相册写入（仅添加）</span><span data-lang="en">Photos Library (Add Only)</span></strong><br>
+                <code>NSPhotoLibraryAddUsageDescription</code>
+              </td>
+              <td>
+                <span data-lang="zh">仅申请最小化写入权限（不申请读取相册），用于将电脑传来的图片或「灵感白板」作品保存到系统相册。</span>
+                <span data-lang="en">Write-only permission (no library read access) used solely to save images received from your paired computer or exported from Inspiration Whiteboard.</span>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong><span data-lang="zh">剪贴板与收件箱文件</span><span data-lang="en">Clipboard &amp; Local Files</span></strong><br>
+                <code>UIFileSharingEnabled</code>
+              </td>
+              <td>
+                <span data-lang="zh">仅在你主动点击发送/拉取按钮时访问剪贴板，绝不后台静默监听；电脑传来的文件存放在应用本地 <code>Documents/ReceivedFiles/</code>，方便你在 iOS「文件」App 中管理或删除。</span>
+                <span data-lang="en">Clipboard is read strictly upon manual tap — never monitored in the background. Files received from your computer are saved locally in <code>Documents/ReceivedFiles/</code> for access via the iOS Files app.</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>
+        <span data-lang="zh">3. 后台模式、本地存储与 Apple 隐私清单</span>
+        <span data-lang="en">3. Background Modes, Local Storage &amp; Privacy Manifests</span>
+      </h2>
+      <ul>
+        <li>
+          <span data-lang="zh"><strong>后台运行模式（<code>bluetooth-peripheral</code> / <code>bluetooth-central</code> / <code>audio</code>）</strong>：分别用于在锁屏或短暂切换应用期间保持蓝牙 HID 外设连接不中断、监听已配对主机回连，以及在你主动开启无线听音/无线麦克风时持续局域网实时音频桥接（未开启时绝不常驻音频会话）。</span>
+          <span data-lang="en"><strong>Background Modes (<code>bluetooth-peripheral</code>, <code>bluetooth-central</code>, <code>audio</code>)</strong>: Sustain your paired BLE HID peripheral across screen lock or brief app switches, monitor known host reconnections, and maintain user-initiated local wireless audio streaming (strictly inactive otherwise).</span>
+        </li>
+        <li>
+          <span data-lang="zh"><strong>本地存储与密钥</strong>：偏好设置、自定义面板与语言保存在本机 <code>UserDefaults</code>；伴侣双向认证 P-256 密钥与自签名证书保存在系统 <strong>Keychain</strong>；面板图片缓存保存在 <code>Application Support/PanelAssets/</code>；桌面端本地 AI Agent 接口默认关闭、不在电脑持久化面板数据，且删除操作强制由手机端弹窗确认。</span>
+          <span data-lang="en"><strong>Local Storage &amp; Keychain</strong>: Settings and custom panels stay in local <code>UserDefaults</code>; P-256 mTLS keys stay in Apple <strong>Keychain</strong>; panel image assets stay in <code>Application Support/PanelAssets/</code>. The opt-in local AI Agent gateway is off by default, stores no panel data on desktop, and requires on-device confirmation for deletions.</span>
+        </li>
+        <li>
+          <span data-lang="zh"><strong>Required-Reason API 清单（<code>PrivacyInfo.xcprivacy</code>）</strong>：主 App 如实声明 <code>UserDefaults</code>（<code>CA92.1</code>）、<code>SystemBootTime</code>（<code>35F9.1</code>，应用内计时）与 <code>FileTimestamp</code>（<code>C617.1</code>，容器内缓存清理）；小组件扩展（<code>Widgets</code>）如实声明 <code>UserDefaults</code>（<code>CA92.1</code>）。所有 API 均仅用于本机功能，绝不用于设备指纹识别。</span>
+          <span data-lang="en"><strong>Apple Privacy Manifests</strong>: The main app declares <code>UserDefaults</code> (<code>CA92.1</code>), <code>SystemBootTime</code> (<code>35F9.1</code> for in-app elapsed timing), and <code>FileTimestamp</code> (<code>C617.1</code> for in-container asset GC); the Widget extension declares <code>UserDefaults</code> (<code>CA92.1</code>). None are used for fingerprinting.</span>
+        </li>
+      </ul>
+
+      <h2>
+        <span data-lang="zh">4. 儿童隐私与联系我们</span>
+        <span data-lang="en">4. Children's Privacy &amp; Contact</span>
+      </h2>
+      <p>
+        <span data-lang="zh">本应用不收集任何年龄段用户（包括 13 岁以下儿童）的个人身份信息。若对本隐私政策有任何疑问，欢迎通过以下渠道联系我们：</span>
+        <span data-lang="en">We do not collect personal information from users of any age, including children under 13. For any privacy questions, please reach out via:</span>
+      </p>
+      <ul>
+        <li data-config-link="issuesUrl" hidden>
+          <span data-lang="zh">公开反馈通道（GitHub Issues）：</span>
+          <span data-lang="en">Public Feedback (GitHub Issues): </span>
+          <a data-config-link="issuesUrl" href="#" target="_blank" rel="noopener noreferrer"><span data-lang="zh">前往提交 Issue</span><span data-lang="en">Open an Issue</span></a>
+        </li>
+        <li data-config-link="supportEmail" hidden>
+          <span data-lang="zh">支持邮箱：</span>
+          <span data-lang="en">Support Email: </span>
+          <a data-config-link="supportEmail" href="#"><span data-config-text="supportEmail"></span></a>
+        </li>
+        <li>
+          <span data-lang="zh">技术支持中心：</span>
+          <span data-lang="en">Support Center: </span>
+          <a href="./support.html">support.html</a>
+        </li>
+      </ul>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span data-lang="zh">© 2026 BT 外设 Pro · 本地优先，尊重隐私。</span>
+        <span data-lang="en">© 2026 BT Devices Pro · Local-first. Private by design.</span>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html"><span data-lang="zh">首页与下载</span><span data-lang="en">Home</span></a>
+        <a href="./support.html"><span data-lang="zh">技术支持</span><span data-lang="en">Support</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

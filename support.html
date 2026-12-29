@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>技术支持 · BT 外设 Pro</title>
+  <meta name="description" content="BT 外设 Pro 技术支持与排查指南：纯蓝牙配对、电脑伴侣配对、Windows 双端删配对、Mac 辅助功能/录屏/虚拟音频驱动引导与反馈入口。">
+  <link rel="icon" type="image/png" href="./assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./i18n.js"></script>
+</head>
+<body
+  data-title-zh="技术支持 · BT 外设 Pro"
+  data-title-en="Support · BT Devices Pro"
+  data-desc-zh="纯蓝牙配对、Mac/Windows 伴侣配对、Windows 双端删配对、Mac 权限与虚拟音频驱动引导及反馈渠道。"
+  data-desc-en="Standalone BLE pairing, Desktop Companion setup, Windows dual-side unpair, macOS permissions & audio driver setup, and support contact."
+>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <img class="app-icon-ios app-icon-ios-sm" src="./assets/app-icon-pro.png" alt="" width="32" height="32">
+        <span data-lang="zh">BT 外设 Pro</span>
+        <span data-lang="en">BT Devices Pro</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="./index.html">
+          <span data-lang="zh">首页与下载</span>
+          <span data-lang="en">Home &amp; Downloads</span>
+        </a>
+        <a href="./privacy.html">
+          <span data-lang="zh">隐私政策</span>
+          <span data-lang="en">Privacy</span>
+        </a>
+        <a href="./support.html" aria-current="page">
+          <span data-lang="zh">技术支持</span>
+          <span data-lang="en">Support</span>
+        </a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="segmented" role="group" aria-label="Language">
+          <button type="button" data-set-lang="zh" aria-pressed="true">中文</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-btn" data-theme-toggle>◐ 跟随系统</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero hero-compact">
+      <h1>
+        <span data-lang="zh">技术支持与排查指南</span>
+        <span data-lang="en">Support &amp; Troubleshooting</span>
+      </h1>
+      <p class="hero-subtitle">
+        <span data-lang="zh">涵盖纯蓝牙零软件配对、Mac / Windows 伴侣设置、权限引导与常见问题 3 步排查。</span>
+        <span data-lang="en">Quick pairing steps for standalone Bluetooth and Desktop Companions, plus concise 3-step troubleshooting.</span>
+      </p>
+      <div class="anchor-pills">
+        <a href="#pairing"><span data-lang="zh">首次配对</span><span data-lang="en">First-Time Pairing</span></a>
+        <a href="#faq"><span data-lang="zh">常见问题</span><span data-lang="en">FAQ</span></a>
+        <a href="#contact"><span data-lang="zh">提交反馈</span><span data-lang="en">Contact Support</span></a>
+      </div>
+    </section>
+
+    <section class="section" id="pairing">
+      <div class="section-header">
+        <h2>
+          <span data-lang="zh">快速配对</span>
+          <span data-lang="en">Quick Pairing</span>
+        </h2>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="badge-row">
+            <span class="badge badge-green">
+              <span data-lang="zh">无需安装电脑软件</span>
+              <span data-lang="en">No Host App Needed</span>
+            </span>
+          </div>
+          <h3>
+            <span data-lang="zh">1. 纯蓝牙直连（全部主机通用）</span>
+            <span data-lang="en">1. Pure Bluetooth Pairing</span>
+          </h3>
+          <ol class="prose" style="margin: 0;">
+            <li>
+              <span data-lang="zh">打开 <strong>BT 外设 Pro</strong> 并允许蓝牙权限，应用即自动开始广播标准蓝牙键鼠信号。</span>
+              <span data-lang="en">Open <strong>BT Devices Pro</strong> and allow Bluetooth. Standard BLE HID advertising begins automatically.</span>
+            </li>
+            <li>
+              <span data-lang="zh">在目标主机（Mac / Windows / iPad / Android / Linux）系统蓝牙设置中配对连接。</span>
+              <span data-lang="en">Pair from System Bluetooth Settings on your Mac, Windows PC, iPad, Android, or Linux host.</span>
+            </li>
+            <li>
+              <span data-lang="zh"><strong>同一 Apple ID 的 Mac 搜不到？</strong>点击 App 左上角连接胶囊 →「添加新设备」→「扫描连接」即可从手机主动发起直连。</span>
+              <span data-lang="en"><strong>Same-Apple-ID Mac hiding your iPhone?</strong> Tap the top-left connection pill → <em>Add New Device</em> → <em>Scan &amp; Connect</em>.</span>
+            </li>
+          </ol>
+        </article>
+
+        <article class="card">
+          <div class="badge-row">
+            <span class="badge badge-pro">
+              <span data-lang="zh">可选加密增强</span>
+              <span data-lang="en">Optional Encrypted Link</span>
+            </span>
+          </div>
+          <h3>
+            <span data-lang="zh">2. 配对 Mac / Windows 伴侣</span>
+            <span data-lang="en">2. Pairing Mac / Windows Companion</span>
+          </h3>
+          <ol class="prose" style="margin: 0;">
+            <li>
+              <span data-lang="zh">从 <a href="./index.html#downloads">下载区</a> 安装并启动对应平台的桌面伴侣。</span>
+              <span data-lang="en">Install and launch the Companion from the <a href="./index.html#downloads">Downloads section</a>.</span>
+            </li>
+            <li>
+              <span data-lang="zh">保持手机与电脑处于同一局域网 Wi-Fi，或直接插 Type-C 数据线（macOS 也支持无路由器 AWDL 直连）。</span>
+              <span data-lang="en">Connect to the same Wi-Fi or plug in a USB cable (macOS also supports routerless AWDL).</span>
+            </li>
+            <li>
+              <span data-lang="zh">在 iOS 端点击「配对电脑伴侣」扫描二维码（或核对 6 位安全码），完成后将自动按 <code>USB &gt; Wi-Fi &gt; AWDL</code> 优选传输链路。</span>
+              <span data-lang="en">Tap <em>Pair Desktop Companion</em> to scan the QR code (or verify the 6-digit SAS code). Transport auto-selects <code>USB &gt; Wi-Fi &gt; AWDL</code>.</span>
+            </li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="section-header">
+        <h2>
+          <span data-lang="zh">常见问题</span>
+          <span data-lang="en">Frequently Asked Questions</span>
+        </h2>
+      </div>
+
+      <div class="faq-list">
+        <!-- FAQ 1 -->
+        <details class="faq-item" open>
+          <summary>
+            <span data-lang="zh">Windows 显示「已连接」，但键鼠没有反应怎么办？</span>
+            <span data-lang="en">Windows shows "Connected", but mouse &amp; keyboard don't respond</span>
+          </summary>
+          <div class="faq-body">
+            <p class="faq-summary-line">
+              <span data-lang="zh">结论：在 Windows 与 iPhone 双端同时删除配对记录后重配即可立即恢复。</span>
+              <span data-lang="en">Fix: Remove the pairing on both Windows and iPhone, then pair again.</span>
+            </p>
+            <ol>
+              <li>
+                <span data-lang="zh">在 <strong>Windows 设置 → 蓝牙和其他设备</strong> 中删除你的 iPhone / iPad；</span>
+                <span data-lang="en">Remove your iPhone/iPad in <strong>Windows Settings → Bluetooth &amp; devices</strong>;</span>
+              </li>
+              <li>
+                <span data-lang="zh">同时在 <strong>iPhone 设置 → 蓝牙</strong> 中找到该电脑，点 <code>i</code> → <strong>忽略此设备</strong>（切勿只删 Windows 单边）；</span>
+                <span data-lang="en">Also open <strong>iPhone Settings → Bluetooth</strong>, tap <code>i</code> next to the PC, and tap <strong>Forget This Device</strong>;</span>
+              </li>
+              <li>
+                <span data-lang="zh">回到 BT 外设 Pro 确认广播已开启，从 Windows 端重新配对即可；若已安装 Windows 伴侣，可直接在托盘菜单使用「重启异常 HID 驱动节点」。</span>
+                <span data-lang="en">Return to BT Devices Pro and re-pair from Windows. If Windows Companion is installed, you can also use <em>Restart HID Driver Node</em> from the tray menu.</span>
+              </li>
+            </ol>
+            <p class="tech-footnote">
+              <span data-lang="zh">技术备注：Windows 蓝牙栈强缓存 GATT 句柄，单边删配对或覆盖重装易触发 <code>BTHUSB Event ID 16</code>、<code>CM_PROB_PHANTOM</code> 或 <code>Code 10</code>；运行 Windows 伴侣可自动通过反向 BLE 信标唤醒休眠节点。</span>
+              <span data-lang="en">Technical note: Windows caches GATT handles aggressively (<code>BTHUSB Event ID 16</code>, <code>CM_PROB_PHANTOM</code>, <code>Code 10</code>). Running Windows Companion revives phantom nodes via reverse-BLE beacons.</span>
+            </p>
+          </div>
+        </details>
+
+        <!-- FAQ 2 -->
+        <details class="faq-item">
+          <summary>
+            <span data-lang="zh">Mac 伴侣需要哪些系统权限？如何安装或卸载虚拟耳麦驱动？</span>
+            <span data-lang="en">Which macOS permissions are required, and how do I manage the virtual audio driver?</span>
+          </summary>
+          <div class="faq-body">
+            <p class="faq-summary-line">
+              <span data-lang="zh">结论：将 App 放入 <code>/Applications</code>，按需授予辅助功能、屏幕录制与本地网络权限即可。</span>
+              <span data-lang="en">Fix: Run the app from <code>/Applications</code> and enable Accessibility, Screen Recording, and Local Network as needed.</span>
+            </p>
+            <ol>
+              <li>
+                <span data-lang="zh"><strong>辅助功能</strong>（必备）：在「系统设置 → 隐私与安全性 → 辅助功能」勾选 <code>BT Devices Companion</code>，用于注入 120Hz 触控、输入法文本与快捷键；</span>
+                <span data-lang="en"><strong>Accessibility</strong> (required for input): Enable <code>BT Devices Companion</code> in <em>System Settings → Privacy &amp; Security → Accessibility</em>;</span>
+              </li>
+              <li>
+                <span data-lang="zh"><strong>屏幕与系统音频录制 + 本地网络</strong>：用于白板抓屏、实时屏幕批注、Process Tap 免驱动听音与 Bonjour 局域网发现；</span>
+                <span data-lang="en"><strong>Screen &amp; System Audio Recording + Local Network</strong>: Needed for Whiteboard screen capture, live screen annotation, driverless Process Tap audio, and Bonjour discovery;</span>
+              </li>
+              <li>
+                <span data-lang="zh"><strong>虚拟耳麦驱动</strong>：仅听电脑声音可在 macOS 14.2+ 免装驱动使用 Process Tap；需要无线麦克风全双工通话时，在 Mac 伴侣窗口一键安装或随时一键卸载纯用户态的 <code>BTDevicesAudio.driver</code>。</span>
+                <span data-lang="en"><strong>Virtual Audio Driver</strong>: Use driverless Process Tap for listen-only on macOS 14.2+, or 1-click install/uninstall user-space <code>BTDevicesAudio.driver</code> inside Mac Companion for full-duplex wireless mic.</span>
+              </li>
+            </ol>
+          </div>
+        </details>
+
+        <!-- FAQ 3 -->
+        <details class="faq-item">
+          <summary>
+            <span data-lang="zh">无线听音 / 麦克风开关不可点，或锁屏后未显示灵动岛怎么办？</span>
+            <span data-lang="en">Wireless audio toggles are disabled, or Dynamic Island didn't show up</span>
+          </summary>
+          <div class="faq-body">
+            <p class="faq-summary-line">
+              <span data-lang="zh">结论：先在电脑伴侣开启「允许接管音频」总开关，并在手机 App 前台启动听音/拾音。</span>
+              <span data-lang="en">Fix: Enable the desktop master audio toggle first, and start audio while the iOS app is in the foreground.</span>
+            </p>
+            <ol>
+              <li>
+                <span data-lang="zh">在 Mac / Windows 伴侣主窗口打开<strong>「允许手机端接管麦克风与音频输出」</strong>总授权（防止电脑声音被误接管；断线 7 秒后电脑自动恢复原默认设备）；</span>
+                <span data-lang="en">Enable <em>Allow phone to take over microphone &amp; audio output</em> in Desktop Companion (your computer automatically restores default devices 7 seconds after disconnect);</span>
+              </li>
+              <li>
+                <span data-lang="zh">在前台打开无线听音或麦克风后再锁屏/切换应用（iOS 系统要求普通实时活动必须在前台创建）；</span>
+                <span data-lang="en">Start listening or mic while the app is open in the foreground before locking the screen (iOS requires foreground creation for Live Activities);</span>
+              </li>
+              <li>
+                <span data-lang="zh">在 iOS「设置 → BT 外设 Pro」确认已开启「实时活动」。</span>
+                <span data-lang="en">Verify <em>Live Activities</em> is enabled for BT Devices Pro in iOS Settings.</span>
+              </li>
+            </ol>
+          </div>
+        </details>
+
+        <!-- FAQ 4 -->
+        <details class="faq-item">
+          <summary>
+            <span data-lang="zh">连接 iPadOS、Android 平板（如 ColorOS）或遇到 macOS Wi-Fi 微顿挫？</span>
+            <span data-lang="en">Tips for iPadOS, Android tablets (ColorOS), or periodic macOS Wi-Fi micro-stutters</span>
+          </summary>
+          <div class="faq-body">
+            <ol>
+              <li>
+                <span data-lang="zh"><strong>iPadOS</strong>：保持默认的 <code>universalComposite</code> Profile 即可正常使用光标、滚动与 <code>⌘+Tab</code> / <code>⌘+Space</code> 全局快捷键；</span>
+                <span data-lang="en"><strong>iPadOS</strong>: Keep the default <code>universalComposite</code> profile for pointer, scrolling, and global <code>⌘+Tab</code> / <code>⌘+Space</code> shortcuts;</span>
+              </li>
+              <li>
+                <span data-lang="zh"><strong>Android 平板 / ColorOS</strong>：日常切后台即可，尽量避免上滑强杀 App；若强杀后出现已连无响应，双端取消配对重连即可恢复；</span>
+                <span data-lang="en"><strong>Android Tablets / ColorOS</strong>: Avoid force-quitting the app; if HID stops responding after a force-quit, unpair on both sides and pair again;</span>
+              </li>
+              <li>
+                <span data-lang="zh"><strong>macOS Wi-Fi 0.5 秒周期顿挫</strong>：优先插 Type-C 数据线直连，或在 Mac 伴侣设置中按需开启「Wi-Fi 极速抗卡顿（暂停 AWDL）」（关闭开关或退出伴侣自动恢复隔空投送）。</span>
+                <span data-lang="en"><strong>macOS 0.5s Wi-Fi stutter</strong>: Plug in USB (auto-preferred) or toggle <em>Wi-Fi Anti-Stutter (Pause AWDL)</em> in Mac Companion — AirDrop restores automatically when toggled off or quitting.</span>
+              </li>
+            </ol>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section-header">
+        <h2>
+          <span data-lang="zh">联系技术支持</span>
+          <span data-lang="en">Contact Support</span>
+        </h2>
+        <p>
+          <span data-lang="zh">反馈问题时建议附上 iOS 版本、电脑系统版本，以及 App 内「设置 → 通用与诊断」中复制的状态摘要。</span>
+          <span data-lang="en">Please include your iOS version, desktop OS version, and the diagnostic summary copied from <em>Settings → General &amp; Diagnostics</em>.</span>
+        </p>
+      </div>
+
+      <article class="card">
+        <div class="hero-actions" style="justify-content: flex-start;">
+          <a class="btn btn-primary" data-config-link="issuesUrl" href="#" target="_blank" rel="noopener noreferrer" hidden>
+            <span data-lang="zh">提交问题反馈（GitHub Issues）</span>
+            <span data-lang="en">Report an Issue (GitHub Issues)</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a class="btn btn-secondary" data-config-link="supportEmail" href="#" hidden>
+            <span data-lang="zh">发送支持邮件：</span>
+            <span data-lang="en">Email Support: </span>
+            <span data-config-text="supportEmail"></span>
+          </a>
+          <span class="status-pill" data-config-fallback="issuesUrl">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-lang="zh">公开反馈入口将在 v1.0.0 同步启用（开源版问题可前往开源仓库）</span>
+            <span data-lang="en">Public Pro support portal opens with v1.0.0 (Open Edition issues live on GitHub)</span>
+          </span>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span data-lang="zh">© 2026 BT 外设 Pro · 本地优先，尊重隐私。</span>
+        <span data-lang="en">© 2026 BT Devices Pro · Local-first. Private by design.</span>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html"><span data-lang="zh">首页与下载</span><span data-lang="en">Home</span></a>
+        <a href="./privacy.html"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy</span></a>
+        <a data-config-link="siblingSiteUrl" href="https://github.com/weivea/bluetooth-device-open" target="_blank" rel="noopener noreferrer">
+          <span data-lang="zh">开源纯蓝牙版</span>
+          <span data-lang="en">Open Edition</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
