@@ -14,7 +14,7 @@
     releasesUrl: "https://github.com/weivea/bt-devices-pro/releases/latest",
     issuesUrl: "https://github.com/weivea/bt-devices-pro/issues/new/choose",
     macMirrorUrl: "",         // Optional China high-speed direct link (.dmg)
-    winMirrorUrl: "",         // Optional China high-speed direct link (.exe / .zip)
+    winMirrorUrl: "",         // Optional China high-speed direct link (.exe)
     siblingSiteUrl: "https://weivea.github.io/bluetooth-device-open/",
     supportEmail: ""          // Optional public support email, e.g. "support@example.com"
   };

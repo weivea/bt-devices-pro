@@ -24,7 +24,7 @@ Official public website, privacy policy, support portal, and free Desktop Compan
 | Platform | Requirements | Distribution Artifacts | Notes |
 | --- | --- | --- | --- |
 | **macOS** | macOS 14.0 Sonoma or later (Apple Silicon & Intel) | `BTDevicesCompanion-v*-macOS.dmg` | Signed with Apple `Developer ID Application`, Apple Notarized & stapled. Drag to `/Applications` and grant Accessibility (+ Screen Recording for capture/annotation). |
-| **Windows** | Windows 10 (2004+) / Windows 11 (x64) | `BTDevicesCompanion-Setup-v*-win-x64.exe` (recommended) & `-portable.zip` | Self-contained `.NET 8` build (zero runtime prerequisites). Also provides free Windows BLE HID sleep keep-alive and `Code 10` recovery for the open-source edition. |
+| **Windows** | Windows 10 (2004+) / Windows 11 (x64) | `BTDevicesCompanion-Setup-v*-win-x64.exe` | Self-contained `.NET 8` installer (zero runtime prerequisites; supports both Admin and per-user non-admin installation). Also provides free Windows BLE HID sleep keep-alive and `Code 10` recovery for the open-source edition. |
 
 Every release includes a `SHA256SUMS.txt` manifest so you can verify file integrity before installing.
 
@@ -50,6 +50,6 @@ Every release includes a `SHA256SUMS.txt` manifest so you can verify file integr
 | 平台 | 系统要求 | 交付物 | 使用说明 |
 | --- | --- | --- | --- |
 | **macOS** | macOS 14.0 Sonoma 及以上（Apple Silicon + Intel 通用） | `BTDevicesCompanion-v*-macOS.dmg` | Apple `Developer ID Application` 签名并完成官方公证与离线装订；拖入「应用程序」运行，按引导授予辅助功能（及截屏批注所需的录屏权限）。 |
-| **Windows** | Windows 10 (2004+) / Windows 11 (x64) | `BTDevicesCompanion-Setup-v*-win-x64.exe`（推荐）与 `-portable.zip` | 自包含 `.NET 8` 运行时（零运行库依赖）；同时免费提供 Windows 蓝牙 HID 休眠防断连保活与 `Code 10` 异常恢复（兼容开源版）。 |
+| **Windows** | Windows 10 (2004+) / Windows 11 (x64) | `BTDevicesCompanion-Setup-v*-win-x64.exe` | 自包含 `.NET 8` 安装器（零运行库依赖，支持管理员与仅当前用户免管理员安装）；同时免费提供 Windows 蓝牙 HID 休眠防断连保活与 `Code 10` 异常恢复（兼容开源版）。 |
 
 每个版本均随附 `SHA256SUMS.txt` 校验摘要，安装前可直接核验文件完整性。
