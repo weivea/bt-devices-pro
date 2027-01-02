@@ -8,7 +8,9 @@
   <link rel="icon" type="image/png" href="./assets/favicon-32.png">
   <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
   <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./home.css">
   <script src="./i18n.js"></script>
+  <script defer src="./demos.js"></script>
 </head>
 <body
   data-title-zh="BT 外设 Pro · 无线蓝牙外设与桌面生产力中枢"
@@ -20,8 +22,9 @@
     <div class="container header-inner">
       <a class="brand" href="./index.html">
         <img class="app-icon-ios app-icon-ios-sm" src="./assets/app-icon-pro.png" alt="" width="32" height="32">
-        <span data-lang="zh">BT 外设 Pro</span>
-        <span data-lang="en">BT Devices Pro</span>
+        <span data-lang="zh">BT 外设</span>
+        <span data-lang="en">BT Devices</span>
+        <span class="edition">Pro</span>
       </a>
 
       <nav class="nav-links" aria-label="Primary">
@@ -29,6 +32,8 @@
           <span data-lang="zh">首页与下载</span>
           <span data-lang="en">Home &amp; Downloads</span>
         </a>
+        <a href="#pro-features"><span data-lang="zh">互动演示</span><span data-lang="en">Demos</span></a>
+        <a href="#compare"><span data-lang="zh">版本对比</span><span data-lang="en">Compare</span></a>
         <a href="./privacy.html">
           <span data-lang="zh">隐私政策</span>
           <span data-lang="en">Privacy</span>
@@ -50,500 +55,300 @@
   </header>
 
   <main>
-    <section class="hero">
-      <div class="container">
-        <div class="hero-icon-lockup">
-          <img class="app-icon-ios hero-icon-pro" src="./assets/app-icon-pro.png" alt="BT Devices Pro iOS Icon" width="78" height="78">
-          <span class="hero-bridge" aria-hidden="true">⇄ mTLS</span>
-          <img class="app-icon-macos hero-icon-companion" src="./assets/companion-icon-mac.png" alt="BT Devices Companion Icon" width="92" height="92">
-        </div>
-
-        <div>
-          <span class="eyebrow">
-            <span data-lang="zh">App Store 名「BT 外设」· 纯蓝牙永久免费 · 一次买断解锁 Pro</span>
-            <span data-lang="en">App Store "BT Devices" · Free Pure Bluetooth · One-Time Pro Unlock</span>
-          </span>
-        </div>
-
-        <h1>
-          <span data-lang="zh">把 iPhone 与 iPad 变成你的全能桌面控制台</span>
-          <span data-lang="en">Turn iPhone &amp; iPad into Your Wireless Desktop Deck</span>
-        </h1>
-
-        <p class="hero-subtitle">
-          <span data-lang="zh">免装软件即可纯蓝牙操控键鼠、空鼠与手柄；搭配免费 Mac / Windows 伴侣，更可解锁 <strong>PPT 激光笔与聚光灯、10× 实时桌面批注、灵感白板、120Hz 触控与语音直输、无线耳麦及 AI 定制主题面板</strong>。</span>
-          <span data-lang="en">Pair over pure Bluetooth with zero host software, or add the free Mac &amp; Windows Companion to unlock <strong>PPT laser &amp; spotlight, 10× live screen annotation, Whiteboard, 120Hz trackpad &amp; voice IME, wireless headset, and AI custom panels</strong>.</span>
-        </p>
-
-        <div class="hero-actions">
-          <a class="btn btn-primary" data-config-link="appStoreUrl" href="#" target="_blank" rel="noopener noreferrer" hidden>
-            <span data-lang="zh">前往 App Store 下载</span>
-            <span data-lang="en">Download on App Store</span>
-          </a>
-          <span class="status-pill" data-config-fallback="appStoreUrl">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span data-lang="zh">即将上架 App Store</span>
-            <span data-lang="en">Coming Soon on App Store</span>
-          </span>
-          <a class="btn btn-secondary" href="#downloads">
-            <span data-lang="zh">下载免费桌面伴侣</span>
-            <span data-lang="en">Free Desktop Companion</span>
-          </a>
-          <a class="btn btn-subtle" href="#pro-features">
-            <span data-lang="zh">查看 Pro 专属功能</span>
-            <span data-lang="en">Pro Exclusive Features</span>
-          </a>
-          <a class="btn btn-subtle" href="./support.html">
-            <span data-lang="zh">配对与帮助</span>
-            <span data-lang="en">Pairing &amp; Help</span>
-          </a>
-        </div>
-
-        <div class="platform-strip" aria-label="Supported Platforms">
-          <span class="platform-chip">iOS 17+ / iPadOS</span>
-          <span class="platform-chip">macOS 14+</span>
-          <a class="platform-chip platform-chip-win" href="#win-companion">
-            <span aria-hidden="true">⊞</span>
-            <span data-lang="zh">Windows 10 / 11 · 推荐安装伴侣 ↓</span>
-            <span data-lang="en">Windows 10 / 11 · Companion Recommended ↓</span>
-          </a>
-          <span class="platform-chip">
-            <span data-lang="zh">Android（16+ 支持自动重连）</span>
-            <span data-lang="en">Android (16+ Auto-Reconnect)</span>
-          </span>
-          <span class="platform-chip">Linux</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Prominent Windows Companion Recommendation Banner -->
-    <section class="win-promo-section" aria-label="Windows Companion Recommendation">
-      <div class="container">
-        <div class="win-promo-banner">
-          <div class="win-promo-left">
-            <img class="app-icon-desktop" src="./assets/companion-icon-win.png" alt="Windows Companion Icon" width="52" height="52">
-            <div class="win-promo-copy">
-              <div class="badge-row" style="margin-bottom: 6px;">
-                <span class="badge badge-blue">
-                  <span aria-hidden="true">⊞</span>
-                  <span data-lang="zh">Windows 用户强烈推荐</span>
-                  <span data-lang="en">Recommended for Windows</span>
-                </span>
-                <span class="badge badge-green">
-                  <span data-lang="zh">免费 · 零运行库</span>
-                  <span data-lang="en">Free · Self-Contained</span>
-                </span>
-              </div>
-              <h2>
-                <span data-lang="zh">正在使用 Windows 10 / 11？建议先安装免费「BT Devices 伴侣」</span>
-                <span data-lang="en">Using Windows 10 / 11? Install the Free BT Devices Companion</span>
-              </h2>
-              <p>
-                <span data-lang="zh">自动解决 Windows 蓝牙休眠断连与 HID 节点卡死，并一键解锁 120Hz 平滑触控、系统输入法与语音直输、全屏 PPT 激光笔与实时批注、WASAPI 无线耳麦与文件秒传（同时免费兼容开源版蓝牙保活）。</span>
-                <span data-lang="en">Automatically revives Windows Bluetooth sleep drops &amp; stuck HID nodes while unlocking 120Hz trackpad, System IME &amp; voice dictation, full-screen PPT laser &amp; live annotation, WASAPI wireless headset, and instant file drop.</span>
-              </p>
-            </div>
+    <section class="intro">
+      <div class="container intro-layout">
+        <div class="pitch">
+          <div class="availability">
+            <span data-config-fallback="appStoreUrl"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#apple"></use></svg><span data-lang="zh">App Store 即将上架</span><span data-lang="en">Coming to the App Store</span></span>
+            <a data-config-link="appStoreUrl" href="#" target="_blank" rel="noopener noreferrer" hidden><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#apple"></use></svg><span data-lang="zh">在 App Store 下载 ↗</span><span data-lang="en">Download on the App Store ↗</span></a>
+            <span>iOS 17+</span>
           </div>
-          <div class="win-promo-actions">
-            <a class="btn btn-primary" href="#win-companion">
-              <span aria-hidden="true">⊞</span>
-              <span data-lang="zh">下载 Windows 伴侣</span>
-              <span data-lang="en">Get Windows Companion</span>
-              <span aria-hidden="true">↓</span>
-            </a>
+          <h1><span data-lang="zh">一部手机，<br><em>掌控整个桌面。</em></span><span data-lang="en">One phone.<br><em>Full control.</em></span></h1>
+          <p><span data-lang="zh">把 iPhone 或 iPad 变成无线键鼠、演讲激光笔和手柄。蓝牙直连，免装驱动；配合桌面伴侣，还能跨屏传文件、实时批注和定制 AI 面板。</span><span data-lang="en">Turn your iPhone or iPad into a wireless trackpad, keyboard, presenter and gamepad. Pair over Bluetooth, then add the Companion for file transfers, live markup and custom AI panels.</span></p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#downloads"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#download"></use></svg><span data-lang="zh">下载免费桌面伴侣</span><span data-lang="en">Get free Companion</span></a>
+            <a class="btn btn-secondary" href="#presenter"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#play"></use></svg><span data-lang="zh">体验互动演示</span><span data-lang="en">Try the demo</span></a>
+          </div>
+          <div class="pricing"><span data-lang="zh">纯蓝牙永久免费 · Pro 一次买断，无订阅</span><span data-lang="en">Free Bluetooth · One-time Pro upgrade · No subscription</span></div>
+          <div class="hosts">
+            <span><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#apple"></use></svg>macOS</span>
+            <a href="#win-companion"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#windows"></use></svg>Windows</a>
+            <span><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#tablet"></use></svg>iPadOS</span>
+            <span><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#android"></use></svg>Android</span>
+            <span><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#linux"></use></svg>Linux</span>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- Pro Exclusive Superpowers Bento Grid (8 Cards) -->
-    <section class="section" id="pro-features">
-      <div class="container">
-        <div class="section-header">
-          <div class="badge-row">
-            <span class="badge badge-pro">
-              <span data-lang="zh">★ BT 外设 Pro 专属能力</span>
-              <span data-lang="en">★ BT Devices Pro Exclusives</span>
-            </span>
+        <div class="showcase" data-state="combo-transfer">
+          <div class="hardware">
+            <div class="orbit" aria-hidden="true"></div>
+            <div class="laptop">
+              <div class="display">
+                <div class="menubar" aria-hidden="true"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#apple"></use></svg><b>BT Devices</b><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#wifi"></use></svg>9:41</div>
+                <button class="laptop-scene" data-shot="companion">
+                  <img src="./assets/screenshots/desktop-mac-companion.png" width="1440" height="919" loading="eager" alt="Mac Companion">
+                  <span class="transfer-note">
+                    <span class="thumbnail"></span>
+                    <span><b><span data-lang="zh">发布会主视觉_v3.png</span><span data-lang="en">Keynote_v3.png</span></b>
+                    <small><span data-lang="zh">已发送至 iPhone</span><span data-lang="en">Sent to iPhone</span></small></span>
+                    <i>✓</i>
+                  </span>
+                </button>
+                <div class="mini-dock" aria-hidden="true"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#folder"></use></svg><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#browser"></use></svg><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#slides"></use></svg><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#code"></use></svg><img width="28" height="28" src="./assets/app-icon-pro.png" alt=""><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#image"></use></svg></div>
+              </div>
+            </div>
+            <button class="phone" data-shot="combo-transfer">
+              <img width="840" height="1826" src="./assets/screenshots/pro-combo-transfer.png" alt="Trackpad &amp; transfer" loading="eager" fetchpriority="high">
+            </button>
+            <span class="connection"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#bluetooth"></use></svg><span>BLE HID</span><i></i></span>
+            <span class="signal"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#wifi"></use></svg><span>120 Hz</span></span>
           </div>
-          <h2>
-            <span data-lang="zh">远不止无线键鼠：8 大 Pro 专属桌面生产力套件</span>
-            <span data-lang="en">Far Beyond a Bluetooth Mouse: 8 Pro-Exclusive Desktop Studios</span>
-          </h2>
-          <p>
-            <span data-lang="zh">配对免费 Mac / Windows 伴侣即可全面释放局域网与 Type-C 高速加密通道，把 iPhone / iPad 变成演示、批注、耳麦、传文件与 AI 定制一体工作台。</span>
-            <span data-lang="en">Pair the free Mac or Windows Companion over pinned TLS 1.3 mTLS to turn your iPhone or iPad into a complete presentation, annotation, wireless audio, file-transfer, and AI macro studio.</span>
-          </p>
-        </div>
-
-        <div class="grid-2">
-          <!-- Pro Card 1: PPT Presentation Suite + 120Hz Laser & Spotlight -->
-          <article class="card bento-card">
-            <div class="bento-visual" aria-hidden="true">
-              <svg viewBox="0 0 320 104" fill="none">
-                <rect x="16" y="10" width="184" height="84" rx="12" fill="var(--visual-surface)" stroke="var(--visual-stroke)" stroke-width="1.5"/>
-                <rect x="28" y="22" width="84" height="8" rx="4" fill="var(--border-strong)"/>
-                <rect x="28" y="37" width="120" height="5" rx="2.5" fill="var(--border)"/>
-                <rect x="28" y="47" width="96" height="5" rx="2.5" fill="var(--border)"/>
-                <circle cx="152" cy="54" r="22" fill="rgba(250, 204, 21, 0.16)" stroke="rgba(234, 179, 8, 0.65)" stroke-width="1.4" stroke-dasharray="3 3"/>
-                <circle cx="152" cy="54" r="9" fill="rgba(239, 68, 68, 0.25)"/>
-                <circle cx="152" cy="54" r="4.5" fill="#ef4444"/>
-                <rect x="212" y="10" width="92" height="84" rx="12" fill="var(--visual-surface)" stroke="var(--visual-stroke)" stroke-width="1.5"/>
-                <rect x="222" y="20" width="32" height="24" rx="6" fill="var(--bg-subtle)" stroke="var(--border-strong)" stroke-width="1"/>
-                <path d="M241 28l-6 4 6 4" stroke="var(--text-secondary)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-                <rect x="262" y="20" width="32" height="24" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.2"/>
-                <path d="M275 28l6 4-6 4" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-                <rect x="222" y="52" width="72" height="14" rx="7" fill="rgba(239, 68, 68, 0.14)" stroke="rgba(239, 68, 68, 0.5)" stroke-width="1"/>
-                <text x="258" y="62.5" text-anchor="middle" fill="#ef4444" font-size="9" font-weight="700" font-family="system-ui, sans-serif">LASER 120Hz</text>
-                <rect x="222" y="72" width="72" height="12" rx="6" fill="var(--gold-soft)"/>
-                <text x="258" y="81" text-anchor="middle" fill="var(--gold)" font-size="8.5" font-weight="700" font-family="system-ui, sans-serif">SPOTLIGHT</text>
-              </svg>
+          <div class="scene-tabs" data-select="showcase">
+              <button data-mode="combo-transfer" aria-pressed="true"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#trackpad"></use></svg><span data-lang="zh">键鼠快传</span><span data-lang="en">Trackpad</span></button>
+              <button data-mode="ppt-laser" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#slides"></use></svg><span data-lang="zh">演讲</span><span data-lang="en">Slides</span></button>
+              <button data-mode="whiteboard" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#pen"></use></svg><span data-lang="zh">白板</span><span data-lang="en">Board</span></button>
+              <button data-mode="agent-theme" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#spark"></use></svg><span data-lang="zh">AI 定制</span><span data-lang="en">AI</span></button>
+              <button data-mode="ble-connections" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#bluetooth"></use></svg><span data-lang="zh">双链路</span><span data-lang="en">Links</span></button>
             </div>
-            <div class="bento-body">
-              <div class="badge-row" style="margin-bottom: 8px;">
-                <span class="badge badge-pro"><span data-lang="zh">★ Pro 专属</span><span data-lang="en">★ Pro Exclusive</span></span>
-                <span class="badge badge-blue">Mac</span>
-                <a class="win-guide-tag" href="#win-companion"><span aria-hidden="true">⊞</span><span data-lang="zh">Windows 需伴侣 ↓</span><span data-lang="en">Windows Companion ↓</span></a>
-              </div>
-              <h3>
-                <span data-lang="zh">PPT 演讲套件 · 120Hz 体感激光笔与聚光灯</span>
-                <span data-lang="en">PPT Presenter Suite · 120Hz Gyro Laser &amp; Spotlight</span>
-              </h3>
-              <p>
-                <span data-lang="zh">内置「影音演示」专属控制面，集齐 PPT 翻页、放映/黑屏、媒体音量与一体式演示激光栏；<strong>按住亮起、松手即隐</strong>的 120Hz 红点激光笔与高亮聚光灯与系统真实光标像素级合一，支持 100Hz 陀螺仪隔空指点与多屏自动跟随。</span>
-                <span data-lang="en">Dedicated Presenter surface with slide navigation, black-screen toggle, media controls, and a hold-to-show 120Hz laser pointer &amp; spotlight locked pixel-for-pixel with the real cursor via 100Hz gyro across multiple monitors.</span>
-              </p>
-            </div>
-          </article>
-
-          <!-- Pro Card 2: 10x Live Desktop Screen Annotation -->
-          <article class="card bento-card">
-            <div class="bento-visual" aria-hidden="true">
-              <svg viewBox="0 0 320 104" fill="none">
-                <rect x="16" y="10" width="288" height="84" rx="12" fill="var(--visual-surface)" stroke="var(--visual-stroke)" stroke-width="1.5"/>
-                <rect x="28" y="22" width="124" height="60" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" stroke-width="1"/>
-                <path d="M44 64 C66 30, 92 70, 128 34" stroke="var(--accent)" stroke-width="3" stroke-linecap="round"/>
-                <path d="M120 34h10v10" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-                <rect x="44" y="34" width="40" height="22" rx="4" stroke="#ef4444" stroke-width="2" fill="rgba(239,68,68,0.08)"/>
-                <rect x="168" y="20" width="122" height="28" rx="8" fill="var(--gold-soft)" stroke="var(--gold-border)" stroke-width="1.2"/>
-                <text x="229" y="38" text-anchor="middle" fill="var(--gold)" font-size="11" font-weight="700" font-family="system-ui, sans-serif">5× – 10× LIVE ZOOM</text>
-                <rect x="168" y="56" width="56" height="24" rx="7" fill="var(--accent-soft)"/>
-                <text data-lang="zh" x="196" y="71.5" text-anchor="middle" fill="var(--accent)" font-size="9.5" font-weight="700" font-family="system-ui, sans-serif">3s 消逝笔</text>
-                <text data-lang="en" x="196" y="71.5" text-anchor="middle" fill="var(--accent)" font-size="9" font-weight="700" font-family="system-ui, sans-serif">3s Fade</text>
-                <rect x="232" y="56" width="58" height="24" rx="7" fill="var(--emerald-soft)"/>
-                <text data-lang="zh" x="261" y="71.5" text-anchor="middle" fill="var(--emerald)" font-size="9.5" font-weight="700" font-family="system-ui, sans-serif">零劫持光标</text>
-                <text data-lang="en" x="261" y="71.5" text-anchor="middle" fill="var(--emerald)" font-size="8.5" font-weight="700" font-family="system-ui, sans-serif">Free Cursor</text>
-              </svg>
-            </div>
-            <div class="bento-body">
-              <div class="badge-row" style="margin-bottom: 8px;">
-                <span class="badge badge-pro"><span data-lang="zh">★ Pro 专属</span><span data-lang="en">★ Pro Exclusive</span></span>
-                <span class="badge badge-blue">Mac</span>
-                <a class="win-guide-tag" href="#win-companion"><span aria-hidden="true">⊞</span><span data-lang="zh">Windows 需伴侣 ↓</span><span data-lang="en">Windows Companion ↓</span></a>
-              </div>
-              <h3>
-                <span data-lang="zh">10× 实时桌面放大批注工作室</span>
-                <span data-lang="en">10× Live Desktop Screen Annotation Studio</span>
-              </h3>
-              <p>
-                <span data-lang="zh">演示中途点开「屏幕批注」，自动以激光点消失位置默认 <strong>5× 放大</strong>（最高 <strong>10×</strong>）呈现电脑实时屏幕流；不劫持电脑光标，即可单指在电脑屏幕上精准绘制画笔、荧光笔、3 秒消逝笔、箭头、方框、文字胶囊与 Emoji 贴纸，支持一键清屏与撤销重做。</span>
-                <span data-lang="en">Opens live desktop screen mirror auto-zoomed <strong>5×</strong> (up to <strong>10×</strong>) around your laser point — draw smooth ink, highlighters, 3-second fading ink, arrows, shapes, text callouts, and stickers directly onto the computer screen without hijacking the mouse cursor.</span>
-              </p>
-            </div>
-          </article>
-
-          <!-- Pro Card 3: Inspiration Whiteboard & Single-Window Capture -->
-          <article class="card bento-card">
-            <div class="bento-visual" aria-hidden="true">
-              <svg viewBox="0 0 320 104" fill="none">
-                <rect x="16" y="10" width="166" height="84" rx="12" fill="var(--visual-surface)" stroke="var(--visual-stroke)" stroke-width="1.5"/>
-                <rect x="28" y="20" width="142" height="46" rx="7" fill="var(--bg-subtle)" stroke="var(--border)" stroke-width="1"/>
-                <circle cx="52" cy="40" r="9" fill="#f97316"/><text x="52" y="44" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">1</text>
-                <circle cx="96" cy="48" r="9" fill="#1d6bf3"/><text x="96" y="52" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">2</text>
-                <path d="M62 42 L85 47" stroke="var(--accent)" stroke-width="2" stroke-dasharray="3 2"/>
-                <rect x="118" y="31" width="40" height="22" rx="5" fill="var(--gold-soft)" stroke="var(--gold-border)" stroke-width="1.2"/>
-                <text data-lang="zh" x="138" y="45" text-anchor="middle" fill="var(--gold)" font-size="8.5" font-weight="700">备注</text>
-                <text data-lang="en" x="138" y="45" text-anchor="middle" fill="var(--gold)" font-size="8.5" font-weight="700">Note</text>
-                <rect x="28" y="72" width="142" height="12" rx="6" fill="var(--accent-soft)"/>
-                <text data-lang="zh" x="99" y="81" text-anchor="middle" fill="var(--accent)" font-size="8.5" font-weight="700">16 工具矢量画板 · 裁剪旋转</text>
-                <text data-lang="en" x="99" y="81" text-anchor="middle" fill="var(--accent)" font-size="8" font-weight="700">16 Vector Tools · Crop &amp; Rotate</text>
-                <rect x="194" y="14" width="110" height="34" rx="10" fill="var(--visual-surface)" stroke="var(--accent)" stroke-width="1.3"/>
-                <text data-lang="zh" x="249" y="35" text-anchor="middle" fill="var(--accent)" font-size="10.5" font-weight="700" font-family="system-ui, sans-serif">单窗口高清抓取</text>
-                <text data-lang="en" x="249" y="35" text-anchor="middle" fill="var(--accent)" font-size="9.5" font-weight="700" font-family="system-ui, sans-serif">Window Capture</text>
-                <rect x="194" y="56" width="110" height="34" rx="10" fill="var(--emerald-soft)" stroke="rgba(22,163,74,0.35)" stroke-width="1.2"/>
-                <text data-lang="zh" x="249" y="77" text-anchor="middle" fill="var(--emerald)" font-size="10.5" font-weight="700" font-family="system-ui, sans-serif">一键自动 ⌘V/Ctrl+V</text>
-                <text data-lang="en" x="249" y="77" text-anchor="middle" fill="var(--emerald)" font-size="9.5" font-weight="700" font-family="system-ui, sans-serif">1-Tap Auto Paste</text>
-              </svg>
-            </div>
-            <div class="bento-body">
-              <div class="badge-row" style="margin-bottom: 8px;">
-                <span class="badge badge-pro"><span data-lang="zh">★ Pro 专属</span><span data-lang="en">★ Pro Exclusive</span></span>
-                <span class="badge badge-green"><span data-lang="zh">16 工具画板</span><span data-lang="en">16-Tool Studio</span></span>
-                <span class="badge badge-blue">Mac</span>
-                <a class="win-guide-tag" href="#win-companion"><span aria-hidden="true">⊞</span><span data-lang="zh">Windows 需伴侣 ↓</span><span data-lang="en">Windows Companion ↓</span></a>
-              </div>
-              <h3>
-                <span data-lang="zh">灵感白板 · 电脑单窗口抓取与一键自动粘贴</span>
-                <span data-lang="en">Whiteboard · Single-Window Capture &amp; Auto-Paste</span>
-              </h3>
-              <p>
-                <span data-lang="zh">专为需求评审、Bug 标注与 AI 视觉反馈设计：支持空白/点阵/横线/黑板、电脑整屏、<strong>指定单个 App 窗口高清抓取</strong>、相册与拍照 5 种底图与裁剪旋转，配备双向箭头、①②③ 编号图钉、气泡备注、马赛克与高亮框，完成后一键高清自动粘贴到电脑光标处。</span>
-                <span data-lang="en">Capture full desktop, any specific app window, photo, or blank/grid/chalkboard canvas with crop &amp; rotate — annotate with bidirectional arrows, numbered pins, callouts, mosaic blur, and spotlight frames, then auto-paste directly into your desktop editor.</span>
-              </p>
-            </div>
-          </article>
-
-          <!-- Pro Card 4: Full-Duplex Wireless Headset & Mic + Dynamic Island -->
-          <article class="card bento-card">
-            <div class="bento-visual" aria-hidden="true">
-              <svg viewBox="0 0 320 104" fill="none">
-                <rect x="24" y="14" width="272" height="36" rx="18" fill="#0b1220" stroke="var(--gold-border)" stroke-width="1.3"/>
-                <circle cx="44" cy="32" r="5" fill="#4ade80"/>
-                <text x="58" y="35.5" text-anchor="start" fill="#f8fafc" font-size="10.2" font-weight="700" font-family="system-ui, sans-serif">Dynamic Island · 48kHz Opus</text>
-                <g stroke="#dfc08d" stroke-width="2" stroke-linecap="round">
-                  <path d="M238 26v12M245 22v20M252 27v10M259 23v18M266 28v8M273 24v16M280 27v10"/>
-                </g>
-                <rect x="24" y="60" width="84" height="30" rx="9" fill="var(--visual-surface)" stroke="var(--accent)" stroke-width="1.3"/>
-                <text data-lang="zh" x="66" y="79" text-anchor="middle" fill="var(--accent)" font-size="10.5" font-weight="700" font-family="system-ui, sans-serif">🎧 无线听音</text>
-                <text data-lang="en" x="66" y="79" text-anchor="middle" fill="var(--accent)" font-size="9.5" font-weight="700" font-family="system-ui, sans-serif">🎧 Listen</text>
-                <rect x="118" y="60" width="84" height="30" rx="9" fill="var(--visual-surface)" stroke="var(--emerald)" stroke-width="1.3"/>
-                <text data-lang="zh" x="160" y="79" text-anchor="middle" fill="var(--emerald)" font-size="10.5" font-weight="700" font-family="system-ui, sans-serif">🎙 无线麦克风</text>
-                <text data-lang="en" x="160" y="79" text-anchor="middle" fill="var(--emerald)" font-size="9.5" font-weight="700" font-family="system-ui, sans-serif">🎙 Mic</text>
-                <rect x="212" y="60" width="84" height="30" rx="9" fill="var(--gold-soft)" stroke="var(--gold-border)" stroke-width="1.2"/>
-                <text data-lang="zh" x="254" y="79" text-anchor="middle" fill="var(--gold)" font-size="10" font-weight="700" font-family="system-ui, sans-serif">7s 自动还原</text>
-                <text data-lang="en" x="254" y="79" text-anchor="middle" fill="var(--gold)" font-size="9.5" font-weight="700" font-family="system-ui, sans-serif">7s Restore</text>
-              </svg>
-            </div>
-            <div class="bento-body">
-              <div class="badge-row" style="margin-bottom: 8px;">
-                <span class="badge badge-pro"><span data-lang="zh">★ Pro 专属</span><span data-lang="en">★ Pro Exclusive</span></span>
-                <span class="badge badge-blue">Mac</span>
-                <a class="win-guide-tag" href="#win-companion"><span aria-hidden="true">⊞</span><span data-lang="zh">Windows 需伴侣 ↓</span><span data-lang="en">Windows Companion ↓</span></a>
-              </div>
-              <h3>
-                <span data-lang="zh">全双工无线耳机与系统麦克风（配灵动岛）</span>
-                <span data-lang="en">Full-Duplex Wireless Headset &amp; Mic + Dynamic Island</span>
-              </h3>
-              <p>
-                <span data-lang="zh">把 iPhone 或 AirPods 变成电脑的高品质无线耳麦：桌面端设统一音频总授权开关，手机端独立开关「无线听音」与「无线麦克风」；支持 Mac 免驱 Process Tap / 纯 C 虚拟驱动与 Windows 免驱 WASAPI / 单应用混音台，Opus 160kbps 抗抖动与 PCM16 无损双编码，配灵动岛指示且断线 7 秒自动还原电脑原默认声卡。</span>
-                <span data-lang="en">Use your iPhone or AirPods as a wireless computer headset: desktop master toggle with independent phone listen/mic switches, driverless Mac Process Tap or virtual driver, Windows WASAPI + per-app mixer, Opus/PCM16 dual codecs, Live Activity, and 7-second automatic audio restore on disconnect.</span>
-              </p>
-            </div>
-          </article>
-
-          <!-- Pro Card 5: 120Hz Smooth Trackpad + Multilingual IME & Voice -->
-          <article class="card bento-card">
-            <div class="bento-visual" aria-hidden="true">
-              <svg viewBox="0 0 320 104" fill="none">
-                <rect x="18" y="12" width="284" height="80" rx="14" fill="var(--visual-surface)" stroke="var(--visual-stroke)" stroke-width="1.5"/>
-                <rect x="30" y="23" width="76" height="24" rx="12" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.2"/>
-                <text x="68" y="39" text-anchor="middle" fill="var(--accent)" font-size="11" font-weight="700" font-family="system-ui, sans-serif">USB</text>
-                <rect x="122" y="23" width="76" height="24" rx="12" fill="var(--gold-soft)" stroke="var(--gold-border)" stroke-width="1.2"/>
-                <text x="160" y="39" text-anchor="middle" fill="var(--gold)" font-size="11" font-weight="700" font-family="system-ui, sans-serif">Wi-Fi</text>
-                <rect x="214" y="23" width="76" height="24" rx="12" fill="var(--bg-subtle)" stroke="var(--border-strong)" stroke-width="1.1"/>
-                <text x="252" y="39" text-anchor="middle" fill="var(--text-secondary)" font-size="11" font-weight="600" font-family="system-ui, sans-serif">AWDL</text>
-                <text data-lang="zh" x="160" y="65" text-anchor="middle" fill="var(--text)" font-size="10.5" font-weight="700" font-family="system-ui, sans-serif">120Hz 惯性滚动 · 连续捏合 · 中文 / EN / 🎙 语音直输</text>
-                <text data-lang="en" x="160" y="65" text-anchor="middle" fill="var(--text)" font-size="10.5" font-weight="700" font-family="system-ui, sans-serif">120Hz Scroll · Pinch Zoom · System IME &amp; 🎙 Voice</text>
-                <text x="160" y="82" text-anchor="middle" fill="var(--text-muted)" font-size="10" font-weight="600" font-family="ui-monospace, monospace">TLS 1.3 mTLS · AES-256-GCM · Protocol v1.2</text>
-              </svg>
-            </div>
-            <div class="bento-body">
-              <div class="badge-row" style="margin-bottom: 8px;">
-                <span class="badge badge-pro"><span data-lang="zh">★ Pro 专属</span><span data-lang="en">★ Pro Exclusive</span></span>
-                <span class="badge badge-blue">Mac</span>
-                <a class="win-guide-tag" href="#win-companion"><span aria-hidden="true">⊞</span><span data-lang="zh">Windows 需伴侣 ↓</span><span data-lang="en">Windows Companion ↓</span></a>
-              </div>
-              <h3>
-                <span data-lang="zh">120Hz 原生触控、连续捏合与全语种语音直输</span>
-                <span data-lang="en">120Hz Native Trackpad, Pinch Zoom &amp; System IME / Voice</span>
-              </h3>
-              <p>
-                <span data-lang="zh">按 <code>USB &gt; Wi-Fi &gt; AWDL</code> 三波自动优选加密通道，直接用 iPhone 全语种系统输入法、手写、Emoji 与语音听写实时打字到 Mac / Windows 光标处；带来 120Hz 像素级平滑滚动、连续双指捏合、飞鼠屏幕边缘校准及多设备并发输入隔离。</span>
-                <span data-lang="en">Auto-selects <code>USB &gt; Wi-Fi &gt; AWDL</code> over pinned TLS 1.3 mTLS for live multilingual System IME, handwriting, Emoji &amp; voice dictation straight into Mac/Windows cursors, plus 120Hz pixel scrolling, smooth pinch zoom, and multi-device session isolation.</span>
-              </p>
-            </div>
-          </article>
-
-          <!-- Pro Card 6: Bidirectional Clipboard, Camera OCR & File Drop -->
-          <article class="card bento-card">
-            <div class="bento-visual" aria-hidden="true">
-              <svg viewBox="0 0 320 104" fill="none">
-                <rect x="16" y="16" width="66" height="72" rx="12" fill="var(--visual-surface)" stroke="var(--visual-stroke)" stroke-width="1.4"/>
-                <text x="49" y="48" text-anchor="middle" font-size="20">📋</text>
-                <text data-lang="zh" x="49" y="72" text-anchor="middle" fill="var(--text-secondary)" font-size="10" font-weight="700" font-family="system-ui, sans-serif">双向剪贴板</text>
-                <text data-lang="en" x="49" y="72" text-anchor="middle" fill="var(--text-secondary)" font-size="9.5" font-weight="700" font-family="system-ui, sans-serif">Clipboard</text>
-                <rect x="90" y="16" width="66" height="72" rx="12" fill="var(--visual-surface)" stroke="var(--visual-stroke)" stroke-width="1.4"/>
-                <text x="123" y="48" text-anchor="middle" font-size="20">📷</text>
-                <text data-lang="zh" x="123" y="72" text-anchor="middle" fill="var(--text-secondary)" font-size="10" font-weight="700" font-family="system-ui, sans-serif">拍照直贴</text>
-                <text data-lang="en" x="123" y="72" text-anchor="middle" fill="var(--text-secondary)" font-size="9.5" font-weight="700" font-family="system-ui, sans-serif">Photo Paste</text>
-                <rect x="164" y="16" width="66" height="72" rx="12" fill="var(--visual-surface)" stroke="var(--accent)" stroke-width="1.4"/>
-                <text x="197" y="48" text-anchor="middle" font-size="20">🔍</text>
-                <text data-lang="zh" x="197" y="72" text-anchor="middle" fill="var(--accent)" font-size="10" font-weight="700" font-family="system-ui, sans-serif">端侧 OCR</text>
-                <text data-lang="en" x="197" y="72" text-anchor="middle" fill="var(--accent)" font-size="9.5" font-weight="700" font-family="system-ui, sans-serif">Local OCR</text>
-                <rect x="238" y="16" width="66" height="72" rx="12" fill="var(--gold-soft)" stroke="var(--gold-border)" stroke-width="1.4"/>
-                <text x="271" y="48" text-anchor="middle" font-size="20">📁</text>
-                <text data-lang="zh" x="271" y="72" text-anchor="middle" fill="var(--gold)" font-size="10" font-weight="700" font-family="system-ui, sans-serif">拖拽秒传</text>
-                <text data-lang="en" x="271" y="72" text-anchor="middle" fill="var(--gold)" font-size="9.5" font-weight="700" font-family="system-ui, sans-serif">File Drop</text>
-              </svg>
-            </div>
-            <div class="bento-body">
-              <div class="badge-row" style="margin-bottom: 8px;">
-                <span class="badge badge-pro"><span data-lang="zh">★ Pro 专属</span><span data-lang="en">★ Pro Exclusive</span></span>
-                <span class="badge badge-blue">Mac</span>
-                <a class="win-guide-tag" href="#win-companion"><span aria-hidden="true">⊞</span><span data-lang="zh">Windows 需伴侣 ↓</span><span data-lang="en">Windows Companion ↓</span></a>
-              </div>
-              <h3>
-                <span data-lang="zh">双向剪贴板 · 拍照扫描 OCR · 拖拽秒传文件</span>
-                <span data-lang="en">Bidirectional Clipboard, On-Device OCR &amp; File Drop</span>
-              </h3>
-              <p>
-                <span data-lang="zh">按需手动双向拉推剪贴板文字与高清图片（绝不后台静默读取）；手机拍照、录像、录音（<code>.m4a</code>）及自动语种识别的端侧扫描 OCR 识字直发并自动粘贴至电脑；电脑直接将文件拖到 Mac 菜单栏图标或 Windows 主窗口即可零压缩秒传手机收件箱。</span>
-                <span data-lang="en">Manual on-demand clipboard sync for text &amp; HD images; phone camera, video, voice memo (<code>.m4a</code>), and multi-language on-device document OCR auto-pasted to your computer; drag files onto the Mac menu bar icon or Windows Companion window for uncompressed transfer to iOS Inbox.</span>
-              </p>
-            </div>
-          </article>
-
-          <!-- Pro Card 7: AI Agent Custom IP Themes & App Auto-Switch -->
-          <article class="card bento-card">
-            <div class="bento-visual" aria-hidden="true">
-              <svg viewBox="0 0 320 104" fill="none">
-                <rect x="16" y="12" width="128" height="80" rx="12" fill="var(--visual-surface)" stroke="var(--visual-stroke)" stroke-width="1.5"/>
-                <rect x="26" y="22" width="50" height="24" rx="7" fill="var(--gold-soft)" stroke="var(--gold-border)" stroke-width="1.2"/>
-                <text data-lang="zh" x="51" y="38" text-anchor="middle" fill="var(--gold)" font-size="9.5" font-weight="700">IP 换肤</text>
-                <text data-lang="en" x="51" y="38" text-anchor="middle" fill="var(--gold)" font-size="9" font-weight="700">Themes</text>
-                <rect x="82" y="22" width="52" height="24" rx="7" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.2"/>
-                <text x="108" y="38" text-anchor="middle" fill="var(--accent)" font-size="9.5" font-weight="700">1:1 PNG</text>
-                <rect x="26" y="54" width="108" height="28" rx="7" fill="var(--bg-subtle)"/>
-                <text x="80" y="72" text-anchor="middle" fill="var(--text-secondary)" font-size="9.5" font-weight="600" font-family="ui-monospace, monospace">127.0.0.1:47825</text>
-                <path d="M152 52h18m-5-5l5 5-5 5" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                <rect x="178" y="12" width="126" height="80" rx="12" fill="var(--visual-surface)" stroke="var(--accent)" stroke-width="1.4"/>
-                <text data-lang="zh" x="241" y="35" text-anchor="middle" fill="var(--text)" font-size="10.5" font-weight="700" font-family="system-ui, sans-serif">前台应用自动切面板</text>
-                <text data-lang="en" x="241" y="35" text-anchor="middle" fill="var(--text)" font-size="9.5" font-weight="700" font-family="system-ui, sans-serif">App Auto-Switch</text>
-                <rect x="190" y="45" width="46" height="18" rx="9" fill="var(--bg-subtle)"/>
-                <text x="213" y="57" text-anchor="middle" fill="var(--text-secondary)" font-size="8.5" font-weight="600">Keynote</text>
-                <rect x="244" y="45" width="48" height="18" rx="9" fill="var(--bg-subtle)"/>
-                <text x="268" y="57" text-anchor="middle" fill="var(--text-secondary)" font-size="8.5" font-weight="600">VS Code</text>
-                <text data-lang="zh" x="241" y="81" text-anchor="middle" fill="var(--emerald)" font-size="9" font-weight="700">默认关闭 · 删改手机强确认</text>
-                <text data-lang="en" x="241" y="81" text-anchor="middle" fill="var(--emerald)" font-size="8.5" font-weight="700">Opt-In · On-Device Confirm</text>
-              </svg>
-            </div>
-            <div class="bento-body">
-              <div class="badge-row" style="margin-bottom: 8px;">
-                <span class="badge badge-pro"><span data-lang="zh">★ Pro 专属</span><span data-lang="en">★ Pro Exclusive</span></span>
-                <span class="badge badge-blue">Mac</span>
-                <a class="win-guide-tag" href="#win-companion"><span aria-hidden="true">⊞</span><span data-lang="zh">Windows 需伴侣 ↓</span><span data-lang="en">Windows Companion ↓</span></a>
-              </div>
-              <h3>
-                <span data-lang="zh">AI Agent 定制主题面板与电脑应用自动切换</span>
-                <span data-lang="en">AI Agent Custom Themes &amp; Frontmost-App Auto Switch</span>
-              </h3>
-              <p>
-                <span data-lang="zh">电脑切换前台软件（Keynote、剪辑、IDE 等）时，手机 150ms 内自动切换对应控制面；内置默认关闭的本地 AI Agent 网关，一句话让 Copilot / Cursor / Claude 为你生成主题壁纸、微质感按钮、透明 PNG 图标与多步宏，提供 1:1 渲染预览，不在电脑落盘，所有删除强制手机端确认。</span>
-                <span data-lang="en">Auto-switches iOS panels within 150ms as your active desktop app changes; opt-in local AI Agent API (off by default, zero desktop storage, on-device delete confirmation) lets Copilot/Cursor/Claude craft bespoke themed wallpapers, glass buttons, transparent icons, and macros with 1:1 PNG preview.</span>
-              </p>
-            </div>
-          </article>
-
-          <!-- Pro Card 8: Taptic Dial, 5x12 Nested Subpanels & Native Bilingual Dark/Light -->
-          <article class="card bento-card">
-            <div class="bento-visual" aria-hidden="true">
-              <svg viewBox="0 0 320 104" fill="none">
-                <rect x="18" y="12" width="84" height="36" rx="9" fill="var(--visual-surface)" stroke="var(--visual-stroke)" stroke-width="1.5"/>
-                <text data-lang="zh" x="60" y="34" text-anchor="middle" fill="var(--text-secondary)" font-size="10" font-weight="700">18 套预设</text>
-                <text data-lang="en" x="60" y="34" text-anchor="middle" fill="var(--text-secondary)" font-size="9.5" font-weight="700">18 Presets</text>
-                <rect x="18" y="56" width="84" height="36" rx="9" fill="var(--gold-soft)" stroke="var(--gold-border)" stroke-width="1.5"/>
-                <text data-lang="zh" x="60" y="78" text-anchor="middle" fill="var(--gold)" font-size="10" font-weight="700">嵌套子面板</text>
-                <text data-lang="en" x="60" y="78" text-anchor="middle" fill="var(--gold)" font-size="9.5" font-weight="700">Subpanels</text>
-                <rect x="112" y="12" width="90" height="80" rx="12" fill="var(--visual-surface)" stroke="var(--visual-stroke)" stroke-width="1.5"/>
-                <circle cx="157" cy="52" r="24" fill="var(--bg-subtle)" stroke="var(--gold)" stroke-width="2" stroke-dasharray="5 4"/>
-                <circle cx="157" cy="52" r="10" fill="var(--visual-surface)" stroke="var(--accent)" stroke-width="1.5"/>
-                <rect x="212" y="12" width="90" height="36" rx="9" fill="var(--visual-surface)" stroke="var(--accent)" stroke-width="1.4"/>
-                <text x="257" y="34" text-anchor="middle" fill="var(--accent)" font-size="10.5" font-weight="700" font-family="system-ui, sans-serif">中文 · EN</text>
-                <rect x="212" y="56" width="42" height="36" rx="9" fill="#ffffff" stroke="var(--border-strong)" stroke-width="1.2"/>
-                <circle cx="233" cy="74" r="6" fill="#f59e0b"/>
-                <rect x="260" y="56" width="42" height="36" rx="9" fill="#0f172a" stroke="var(--border-strong)" stroke-width="1.2"/>
-                <path d="M284 69a6 6 0 1 0 4 10 5 5 0 1 1-4-10z" fill="#dfc08d"/>
-              </svg>
-            </div>
-            <div class="bento-body">
-              <div class="badge-row" style="margin-bottom: 8px;">
-                <span class="badge badge-green"><span data-lang="zh">18 套内置控制面</span><span data-lang="en">18 Built-In Decks</span></span>
-                <span class="badge badge-blue"><span data-lang="zh">全端双语 &amp; 深浅色</span><span data-lang="en">ZH/EN &amp; Light/Dark</span></span>
-              </div>
-              <h3>
-                <span data-lang="zh">Taptic 机械棘轮旋钮、5×12 自由子面板与后台保活</span>
-                <span data-lang="en">CoreHaptics Detent Dial, Nested Subpanels &amp; Background BLE</span>
-              </h3>
-              <p>
-                <span data-lang="zh">5×12（iPad 8×10 / 10×7）全屏网格支持自由拖拽缩放、单层嵌套子面板与 CoreHaptics 机械棘轮旋钮（滚动/音量/无级缩放/时间轴/切标签/撤销/亮度 7 模式，断线自动降级纯蓝牙），支持锁屏蓝牙保活与全端深浅色、中英双语零重启切换。</span>
-                <span data-lang="en">Fully editable 5×12 (iPad 8×10 / 10×7) grid with nested subpanels, a 7-mode CoreHaptics mechanical detent dial (auto-falls back to BLE when offline), background BLE continuity across screen lock, and instant Light/Dark &amp; ZH/EN switching.</span>
-              </p>
-            </div>
-          </article>
-        </div>
-
-        <!-- Screenshot Gallery Slot: drop 6.9" iPhone & 13" iPad screenshots into ./assets/screenshots/ when captured -->
-      </div>
-    </section>
-
-    <!-- Standalone Pure Bluetooth Foundation (3 Compact Cards) -->
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2>
-            <span data-lang="zh">无伴侣也能独立畅用：完整纯蓝牙 BLE HID 底座</span>
-            <span data-lang="en">Works Standalone Anywhere: Full Pure Bluetooth HID Core</span>
-          </h2>
-          <p>
-            <span data-lang="zh">即使在不便安装伴侣的会议室电脑、平板或电视上，Pro 版同样无需电脑软件即可纯蓝牙直连控制（Windows 主机仍推荐安装免费伴侣避免休眠断连 <a class="win-guide-tag" href="#win-companion"><span aria-hidden="true">⊞</span><span data-lang="zh">下载 Windows 伴侣 ↓</span><span data-lang="en">Get Windows Companion ↓</span></a>）。</span>
-            <span data-lang="en">No desktop app required for conference PCs, tablets, or TVs — pair over standard BLE HID in seconds (<a class="win-guide-tag" href="#win-companion"><span aria-hidden="true">⊞</span><span data-lang="zh">Windows 推荐伴侣 ↓</span><span data-lang="en">Windows Companion Recommended ↓</span></a>).</span>
-          </p>
-        </div>
-
-        <div class="grid-3">
-          <article class="card">
-            <h3>
-              <span data-lang="zh">键鼠一体 &amp; 全功能实体键盘</span>
-              <span data-lang="en">Trackpad &amp; Full QWERTY Keyboard</span>
-            </h3>
-            <p>
-              <span data-lang="zh">大尺寸触控板支持双指右键/滚动、三指拖放与双击拖拽；弹出式物理键盘带绿灯 Caps Lock、F1–F12、方向键与真实长按保持。</span>
-              <span data-lang="en">Multi-touch trackpad with two-finger scroll and three-finger drag, paired with a full QWERTY keyboard featuring Caps Lock LED, F1–F12, arrows, and true key hold.</span>
-            </p>
-          </article>
-
-          <article class="card">
-            <h3>
-              <span data-lang="zh">100Hz 6 轴体感飞行空鼠</span>
-              <span data-lang="en">100Hz 6-DOF Gyro Air Mouse</span>
-            </h3>
-            <p>
-              <span data-lang="zh">「指哪打哪」绝对指向与多屏相对位移一键切换，内置 One-Euro 防抖与大幅晃动自动回中校准，躺沙发、做演示都顺手。</span>
-              <span data-lang="en">Switch instantly between absolute raycast pointing and multi-monitor relative mode, complete with adaptive jitter filtering and shake-to-recenter.</span>
-            </p>
-          </article>
-
-          <article class="card">
-            <h3>
-              <span data-lang="zh">5 套拟真手柄 · 体感与双震动</span>
-              <span data-lang="en">5 Gamepads with Gyro &amp; Haptics</span>
-            </h3>
-            <p>
-              <span data-lang="zh">原生多点触控 Xbox、Switch、Joy-Con L/R（支持横竖双态与滑轨肩键）及 PSP 手柄，支持 6 轴体感、双马达震动与多主机一键切焦点。</span>
-              <span data-lang="en">Multi-touch Xbox, Switch, portrait/sideways Joy-Con L/R, and PSP layouts with 6-axis gyro, dual-motor CoreHaptics rumble, and one-tap multi-host routing.</span>
-            </p>
-          </article>
         </div>
       </div>
     </section>
+
+    <aside class="container">
+      <div class="recommend">
+        <svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#windows"></use></svg>
+        <div><strong><span data-lang="zh">Windows 用户，推荐先装免费伴侣</span><span data-lang="en">On Windows? Start with the free Companion.</span></strong>
+          <p><span data-lang="zh">防止蓝牙休眠断连，一键修复 Code 10。兼容开源版，无需额外运行库。</span><span data-lang="en">Keep Bluetooth awake and fix Code 10 in one click. Works with the open edition, no runtime required.</span></p>
+        </div>
+        <a href="#win-companion"><span data-lang="zh">下载 Windows 伴侣</span><span data-lang="en">Get Windows Companion</span><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#arrow"></use></svg></a>
+      </div>
+    </aside>
+
+    <div id="pro-features" class="container">
+      <section class="story" id="links" data-state="dual">
+        <div class="story-copy">
+          <div class="chapter"><span>01</span><span data-lang="zh">双链路连接</span><span data-lang="en">Dual connection</span></div>
+          <h2><span data-lang="zh">没 Wi-Fi，也能控。</span><span data-lang="en">No Wi-Fi? Still in control.</span></h2>
+          <p><span data-lang="zh">像配对蓝牙键盘一样，通过 BLE HID 直连 macOS、Windows、iPadOS、Android 和 Linux。键鼠和 5 套手柄永久免费，一键切换主机。Pro 还能在手机锁屏或切到后台时保持连接。</span><span data-lang="en">Pair over BLE HID with macOS, Windows, iPadOS, Android or Linux. Keyboard, mouse and five gamepad layouts are free forever. Switch hosts in a tap. Pro keeps the connection alive when you switch apps or lock your phone.</span></p>
+          <div class="choices" data-select="links">
+              <button data-mode="ble" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#bluetooth"></use></svg><span><strong><span data-lang="zh">仅蓝牙 · 免驱直连</span><span data-lang="en">Bluetooth only</span></strong><small><span data-lang="zh">无需网络，也无需在电脑上安装软件。</span><span data-lang="en">No network, driver or computer app needed.</span></small></span></button>
+              <button data-mode="dual" aria-pressed="true"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#wifi"></use></svg><span><strong><span data-lang="zh">蓝牙 + 加密伴侣</span><span data-lang="en">Bluetooth + Companion</span></strong><small><span data-lang="zh">USB → Wi-Fi → AWDL 自动优选，叠加 120 Hz 触控、语音、演讲、白板、耳麦与快传。</span><span data-lang="en">Prefers USB, then Wi-Fi, then AWDL. Adds 120 Hz touch, voice, slides, whiteboard, audio and file transfer.</span></small></span></button>
+              <button data-mode="lock" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#lock"></use></svg><span><strong><span data-lang="zh">锁屏 / UAC 自动兜底</span><span data-lang="en">Lock screen / UAC</span></strong><small><span data-lang="zh">电脑锁屏输入密码，或确认 Windows 管理员弹窗，键鼠自动走蓝牙。</span><span data-lang="en">Bluetooth takes over for password entry and Windows administrator prompts.</span></small></span></button>
+            </div>
+          <p class="fine"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#shield"></use></svg><span data-lang="zh">伴侣采用证书固定的 TLS 1.3 mTLS 与 X25519 / AES-256-GCM。</span><span data-lang="en">Companion: pinned TLS 1.3 mTLS with X25519 / AES-256-GCM.</span></p>
+        </div>
+        <div class="studio link-studio">
+          <div class="pair">
+            <button class="phone" data-shot="ble-connections">
+              <img width="840" height="1826" src="./assets/screenshots/pro-ble-connections.png" alt="Bluetooth &amp; Companion" loading="lazy">
+            </button>
+            <div class="pipes" aria-hidden="true"><span>BLE HID<i></i></span><span>mTLS<i></i></span></div>
+            <div class="host-screen">
+              <button class="capture" data-shot="companion"><img src="./assets/screenshots/desktop-mac-companion.png" loading="lazy" width="1440" height="919" alt="Mac Companion"></button>
+              <div class="host-symbol"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#bluetooth"></use></svg><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#lock"></use></svg><b>••••••</b></div>
+            </div>
+          </div>
+          <div class="under">
+            <button class="preview" id="pairing" aria-pressed="false"><img loading="lazy" width="34" height="42" src="./assets/screenshots/pro-ble-pairing-guide.png" alt=""><img loading="lazy" width="52" height="42" src="./assets/screenshots/desktop-mac-pairing-qr.png" alt=""><span data-lang="zh">扫码配对演示</span><span data-lang="en">Pair by QR</span></button>
+            <a href="./support.html"><span data-lang="zh">配对帮助 →</span><span data-lang="en">Pairing help →</span></a>
+          </div>
+          <p class="fine pairing-guide"><span data-lang="zh">在自己的电脑上打开伴侣，显示配对码。手机点「添加新设备 → 伴侣局域网」，扫码后核对两端数字并确认信任。图中为示例码。</span><span data-lang="en">Show a code in your own Companion. On the phone, choose Add device → Companion, scan and compare both codes before trusting. The code shown here is an example.</span></p>
+        </div>
+      </section>
+
+      <section class="story reverse" id="transfer" data-state="drop">
+        <div class="story-copy">
+          <div class="chapter"><span>02</span><span data-lang="zh">文件与剪贴板</span><span data-lang="en">Files &amp; clipboard</span></div>
+          <h2><span data-lang="zh">手机拍，电脑贴。</span><span data-lang="en">Snap here. Paste there.</span></h2>
+          <p><span data-lang="zh">拍下纸上的字，直接填进电脑文档。反过来，把电脑上的文件拖给手机，原图原片随身带走。</span><span data-lang="en">Scan a printed page straight into a document. Going the other way? Drag a file to your phone and take the original with you.</span></p>
+          <div class="choices" data-select="transfer">
+              <button data-mode="ocr" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#scan"></use></svg><span><strong><span data-lang="zh">拍照 / OCR → 自动粘贴</span><span data-lang="en">Camera / OCR → paste</span></strong><small><span data-lang="zh">直接贴照片，或在手机端扫描多语种文档，识别的文字直达电脑光标。</span><span data-lang="en">Paste a photo or scan a multilingual document on device. Recognized text goes straight to the cursor.</span></small></span></button>
+              <button data-mode="drop" aria-pressed="true"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#folder"></use></svg><span><strong><span data-lang="zh">电脑拖拽 → 手机收件箱</span><span data-lang="en">Drop files → phone inbox</span></strong><small><span data-lang="zh">拖到 Mac 菜单栏图标或 Windows 伴侣窗口。任意文件局域网原样传输，到手机就能保存或分享。</span><span data-lang="en">Drop any file on the Mac menu bar icon or Windows Companion. Save or share the original on your phone, uncompressed over LAN.</span></small></span></button>
+              <button data-mode="clip" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#copy"></use></svg><span><strong><span data-lang="zh">双向剪贴板</span><span data-lang="en">Two-way clipboard</span></strong><small><span data-lang="zh">推送文字或高清图并自动 ⌘V / Ctrl+V，也可一键拉取电脑剪贴板。</span><span data-lang="en">Send text or a full-resolution image with automatic ⌘V / Ctrl+V. Pull the computer clipboard back in one tap.</span></small></span></button>
+              <button data-mode="media" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#mic"></use></svg><span><strong><span data-lang="zh">录音与视频直传</span><span data-lang="en">Voice &amp; video</span></strong><small><span data-lang="zh">录一条 .m4a 备忘，或拍一段视频，直接发到电脑。</span><span data-lang="en">Record a .m4a voice memo or shoot a clip and send it to your computer.</span></small></span></button>
+            </div>
+        </div>
+        <div class="studio file-studio">
+          <div class="pair">
+            <div class="host-screen">
+              <button class="capture" data-shot="companion"><img src="./assets/screenshots/desktop-mac-companion.png" loading="lazy" width="1440" height="919" alt="Mac Companion"></button>
+              <div class="window"><div class="bar"><i></i><i></i><i></i><b>BT Devices</b></div><div class="receipt"></div></div>
+            </div>
+            <div class="route" aria-hidden="true"><i><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#file"></use></svg></i></div>
+            <button class="phone" data-shot="file-inbox">
+              <img width="840" height="1826" src="./assets/screenshots/pro-file-inbox.png" alt="File inbox" loading="lazy">
+            </button>
+          </div>
+          <div class="under"><span class="result" role="status"></span><button class="preview" data-shot="combo-transfer"><img loading="lazy" width="34" height="42" src="./assets/screenshots/pro-combo-transfer.png" alt=""><span data-lang="zh">键鼠与快传</span><span data-lang="en">Trackpad &amp; transfer</span><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#expand"></use></svg></button></div>
+        </div>
+      </section>
+
+      <section class="theater" id="presenter" data-state="laser">
+        <div class="chapter"><span>03</span><span data-lang="zh">演讲与实时批注</span><span data-lang="en">Presentation &amp; annotation</span></div>
+          <h2><span data-lang="zh">让观众跟上你的指尖。</span><span data-lang="en">Keep every eye on your point.</span></h2>
+        <p><span data-lang="zh">在下方幻灯片上移动鼠标或滑动手指。选中消逝笔圈出第四季度，墨迹会在 3 秒后消失。</span><span data-lang="en">Move your pointer or slide a finger across the slide. Circle Q4 with fading ink and watch it disappear after three seconds.</span></p>
+        <div class="studio ppt-studio">
+          <div class="slide-controls">
+            <div class="tools" data-select="presenter">
+              <button data-mode="laser" aria-pressed="true"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#target"></use></svg><span data-lang="zh">激光点</span><span data-lang="en">Laser</span></button>
+              <button data-mode="spot" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#light"></use></svg><span data-lang="zh">聚光灯</span><span data-lang="en">Spotlight</span></button>
+              <button data-mode="ink" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#pen"></use></svg><span data-lang="zh">3 秒消逝笔</span><span data-lang="en">3s ink</span></button>
+              <button data-mode="zoom" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#search"></use></svg><span data-lang="zh">聚焦放大</span><span data-lang="en">Zoom</span></button>
+            </div>
+            <button class="capture" data-shot="ppt-overlay"><img src="./assets/screenshots/desktop-mac-ppt-overlay.png" loading="lazy" width="1440" height="810" alt="Mac · Keynote"></button>
+            <div class="slide" tabindex="0" aria-describedby="slide-help" role="group">
+              <svg viewBox="0 0 800 450" aria-hidden="true">
+                <defs>
+                  <linearGradient id="bar" x2="0" y2="1"><stop stop-color="#83d6ff"/><stop offset="1" stop-color="#2159ed"/></linearGradient>
+                  <linearGradient id="last" x2="0" y2="1"><stop stop-color="#fff1c6"/><stop offset="1" stop-color="#d69852"/></linearGradient>
+                  <g id="slide-art">
+                    <text x="52" y="61" font-size="16" fill="#a2b8ed" letter-spacing="3">BT DEVICES   /   PRO</text>
+                    <text x="52" y="140" font-size="39" font-weight="700" fill="white" id="slide-title">季度增长报告</text>
+                    <text x="48" y="280" font-size="86" font-weight="700" fill="#ffda99">+148%</text>
+                    <text x="56" y="326" font-size="21" fill="#b0c3ec" id="slide-subtitle">Q4 · 同比增长</text>
+                    <path d="M399 360H756M399 290H756M399 220H756M399 150H756M399 80H756" stroke="#ffffff26"/>
+                    <rect x="420" y="280" width="60" height="80" rx="9" fill="url(#bar)"/>
+                    <rect x="505" y="235" width="60" height="125" rx="9" fill="url(#bar)"/>
+                    <rect x="590" y="172" width="60" height="188" rx="9" fill="url(#bar)"/>
+                    <rect x="675" y="84" width="60" height="276" rx="9" fill="url(#last)"/>
+                    <text y="396" font-size="18" fill="#c1d3f7" text-anchor="middle"><tspan x="450">Q1</tspan><tspan x="535">Q2</tspan><tspan x="620">Q3</tspan><tspan x="705">Q4</tspan></text>
+                  </g>
+                </defs>
+                <use href="#slide-art"/>
+                <g class="strokes" fill="none" stroke="#ff5265" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"></g>
+              </svg>
+              <div class="beam"></div>
+              <div class="lens"><svg viewBox="0 0 800 450" aria-hidden="true"><use href="#slide-art"/></svg></div>
+            </div>
+            <small id="slide-help"><span data-lang="zh">移动或触摸画面 · 键盘方向键移动，空格切换画笔落笔</span><span data-lang="en">Move or touch the slide · Arrow keys to move, Space to start or stop drawing</span></small>
+          </div>
+          <div class="presenter-phone"><button class="phone" data-shot="ppt-laser">
+              <img width="840" height="1826" src="./assets/screenshots/pro-ppt-laser.png" alt="Presenter controls" loading="lazy">
+            </button><button class="preview" data-shot="screen-annotation"><img loading="lazy" width="34" height="42" src="./assets/screenshots/pro-screen-annotation.png" alt=""><span data-lang="zh">实时屏幕批注</span><span data-lang="en">Live annotation</span><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#expand"></use></svg></button></div>
+        </div>
+        <div class="examples">
+          <button class="preview" data-shot="ppt-overlay"><img loading="lazy" width="86" height="48" src="./assets/screenshots/desktop-mac-ppt-overlay.png" alt=""><span data-lang="zh">观众视角 · Mac 实机画面</span><span data-lang="en">Audience view · Mac screenshot</span><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#expand"></use></svg></button>
+          <button id="compare-slide" aria-pressed="false"><span data-lang="zh">对照两端实拍</span><span data-lang="en">Compare both screens</span></button>
+        </div>
+        <div class="notes">
+          <p><strong><span data-lang="zh">120 Hz 体感激光笔</span><span data-lang="en">120 Hz motion pointer</span></strong><span data-lang="zh">演讲时按住点亮、松手即隐，轻点可锁定。上下滑动调节聚光圈，随时切换显示器，不挪动电脑光标。</span><span data-lang="en">Hold to point, release to hide or tap to lock. Swipe vertically to resize the spotlight and switch displays without moving the cursor.</span></p>
+          <p><strong><span data-lang="zh">10× 实时桌面批注</span><span data-lang="en">10× live desktop markup</span></strong><span data-lang="zh">从光点落处放大实时画面，单指画线。荧光笔、消逝笔、箭头、编号图钉、聚焦框和气泡，随讲随标。</span><span data-lang="en">Zoom into the live screen at the laser point. Draw with one finger, highlight, leave fading ink or add arrows, numbered pins, focus boxes and callouts.</span></p>
+        </div>
+      </section>
+
+      <section class="story" id="board" data-state="mark">
+        <div class="story-copy">
+          <div class="chapter"><span>04</span><span data-lang="zh">灵感白板</span><span data-lang="en">Whiteboard</span></div>
+          <h2><span data-lang="zh">只截这个窗口。<br>说清这一处。</span><span data-lang="en">One window. <br>One clear note.</span></h2>
+          <p><span data-lang="zh">评审设计、复现 Bug，或让 AI 帮你改界面。只抓取要讨论的窗口，桌面上的其他内容留给自己。</span><span data-lang="en">Review a design, report a bug or show AI what to change. Capture just the window under discussion and keep the rest of your desktop private.</span></p>
+          <div class="choices" data-select="board">
+              <button data-mode="capture" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#window"></use></svg><span><strong><span data-lang="zh">① 抓取单窗口</span><span data-lang="en">1 · Capture a window</span></strong><small><span data-lang="zh">高清抓取单个 App 或整屏。也可从相册、相机或画布（空白、点阵、横线、黑板）开始。</span><span data-lang="en">Grab one app or the full desktop. Or use a photo, the camera or a blank, dotted, ruled or chalk canvas.</span></small></span></button>
+              <button data-mode="mark" aria-pressed="true"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#pen"></use></svg><span><strong><span data-lang="zh">② 用 16 款矢量工具标注</span><span data-lang="en">2 · Mark up with 16 vector tools</span></strong><small><span data-lang="zh">裁剪、旋转，再加编号图钉、气泡、双向箭头、马赛克和聚焦框。</span><span data-lang="en">Crop and rotate, then add numbered pins, notes, double arrows, mosaic masks and focus frames.</span></small></span></button>
+              <button data-mode="paste" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#copy"></use></svg><span><strong><span data-lang="zh">③ 一键贴回电脑</span><span data-lang="en">3 · Paste back to your computer</span></strong><small><span data-lang="zh">高清合成，自动粘贴进微信、飞书、文档或 AI 对话框。</span><span data-lang="en">Auto-paste the full-resolution composite into WeChat, Lark, a document or your AI chat.</span></small></span></button>
+            </div>
+        </div>
+        <div class="studio board-studio">
+          <div class="pair">
+            <button class="phone" data-shot="whiteboard">
+              <img width="840" height="1826" src="./assets/screenshots/pro-whiteboard.png" alt="Whiteboard" loading="lazy">
+            </button>
+            <button class="capture" data-shot="whiteboard-paste"><img src="./assets/screenshots/desktop-mac-whiteboard-paste.png" loading="lazy" width="1440" height="864" alt="Mac · Whiteboard paste"></button>
+            <div class="board-app">
+              <div class="window"><div class="bar"><i></i><i></i><i></i><b><span data-lang="zh">产品首页</span><span data-lang="en">Product page</span></b></div><div class="design">
+                <div class="banner-art"><b>BT Devices Pro</b><span><span data-lang="zh">下载伴侣</span><span data-lang="en">Download</span></span></div>
+                <div class="tiles"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#folder"></use></svg><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#slides"></use></svg><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#pen"></use></svg><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#spark"></use></svg></div>
+                <div class="markup"><b>1</b><b>2</b><strong><span data-lang="zh">标题再醒目些</span><span data-lang="en">Make the title pop</span></strong></div>
+              </div></div>
+            </div>
+          </div>
+          <div class="result" role="status"></div>
+        </div>
+      </section>
+
+      <section class="story reverse" id="agent" data-state="ocean">
+        <div class="story-copy">
+          <div class="chapter"><span>05</span><span data-lang="zh">AI Agent 主题面板</span><span data-lang="en">AI Agent panels</span></div>
+          <h2><span data-lang="zh">一句话，定制你的控台。</span><span data-lang="en">Describe your ideal deck.</span></h2>
+          <p><span data-lang="zh">打开伴侣的本地 Agent HTTP API，把引导提示词交给 Claude、Copilot 或 Cursor。让 AI 按你的习惯挑选高清壁纸和按键，推到手机，几秒生效，不满意就撤销。</span><span data-lang="en">Enable the local Agent HTTP API in the Companion. Give the starter prompt to Claude, Copilot or Cursor. AI pairs your shortcuts with a wallpaper and sends the panel to your phone in seconds. Undo anytime.</span></p>
+          <div class="choices" data-select="agent">
+              <button data-mode="ocean" aria-pressed="true"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#code"></use></svg><span><strong><span data-lang="zh">海贼王 × VS Code</span><span data-lang="en">High seas × VS Code</span></strong><small><span data-lang="zh">“给我海上日落、Emoji 直输和格式化保存宏。”</span><span data-lang="en">“Give me a sunset at sea, emoji keys and a format-and-save macro.”</span></small></span></button>
+              <button data-mode="cyber" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#film"></use></svg><span><strong><span data-lang="zh">暗黑赛博剪辑台</span><span data-lang="en">Cyberpunk edit suite</span></strong><small><span data-lang="zh">“用霓虹键剪片，再放一个 Taptic 旋钮。”</span><span data-lang="en">“Neon edit keys and a Taptic dial for scrubbing.”</span></small></span></button>
+              <button data-mode="minimal" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#slides"></use></svg><span><strong><span data-lang="zh">极简演讲控台</span><span data-lang="en">Minimal presenter</span></strong><small><span data-lang="zh">“白色大按键，盲操翻页，底部留触控板。”</span><span data-lang="en">“Big white slide controls I can feel my way around, with a trackpad below.”</span></small></span></button>
+            </div>
+          <p class="fine"><span data-lang="zh">选择预设，预览六种按键材质、文本直输和多步宏。仅本地模拟，不调用 AI。</span><span data-lang="en">Preview six key styles, instant text entry and multi-step macros. This local simulation never contacts an AI service.</span></p>
+        </div>
+        <div class="studio agent-studio">
+          <div class="pair">
+            <div class="preview-deck">
+              <div class="key-grid">
+                <b class="imageFill">⌘ ⇧ P</b><b class="neonGlow">⚡</b><b class="keycap3D">⌥ ⇧ F</b>
+                <b class="tintedGlass">⌘ S</b><b class="outline">⌘ C</b><b class="solid">⌘ V</b>
+              </div>
+              <div class="pad"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#trackpad"></use></svg>120 Hz<i></i></div>
+            </div>
+            <button class="phone" data-shot="agent-theme">
+              <img width="840" height="1826" src="./assets/screenshots/pro-agent-theme.png" alt="Custom coding panel" loading="lazy">
+            </button>
+          </div>
+          <div class="under"><span role="status" class="result"></span><button class="preview" data-shot="panels-hub"><img loading="lazy" width="34" height="42" src="./assets/screenshots/pro-panels-hub.png" alt=""><span data-lang="zh">面板中心</span><span data-lang="en">Panel library</span><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#expand"></use></svg></button></div>
+          <small>imageFill · neonGlow · keycap3D · tintedGlass · outline · solid</small>
+        </div>
+      </section>
+
+      <section class="theater" id="switcher" data-state="keynote">
+        <div class="chapter"><span>06</span><span data-lang="zh">应用自动切换</span><span data-lang="en">Automatic switching</span></div>
+          <h2><span data-lang="zh">电脑换应用，手机换面板。</span><span data-lang="en">Switch apps. Your panel follows.</span></h2>
+        <p><span data-lang="zh">点击 Dock 里的应用，看看手机如何跟上。伴侣感知前台窗口，等 150 毫秒确认切换后再换面板。选一套预设，或让 AI Agent 帮你绑定。</span><span data-lang="en">Pick a Dock app and watch the phone follow. The Companion waits 150 ms for the active window to settle before switching panels. Use a preset or let your AI agent bind apps for you.</span></p>
+        <div class="studio switch-studio">
+          <div class="desktop-wrap">
+            <div class="desktop">
+              <div class="menubar"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#apple"></use></svg><b></b><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#wifi"></use></svg>9:41</div>
+              <div class="window"><div class="bar"><i></i><i></i><i></i><b></b></div><div class="workspace">
+                  <div class="keynote"><svg viewBox="0 0 800 450" aria-hidden="true"><use href="#slide-art"/></svg></div>
+                  <div class="vscode"><code><em>const</em> panel = &#123;<br> &nbsp; theme: <b>'sunset'</b>,<br> &nbsp; shortcuts: [<b>'⌘ S'</b>, <b>'⌘ V'</b>]<br>&#125;;<br><br><em>export default</em> panel;</code></div>
+                  <div class="finder"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#folder"></use></svg><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#file"></use></svg><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#image"></use></svg><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#folder"></use></svg><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#film"></use></svg><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#file"></use></svg></div>
+                  <div class="design">
+                <div class="banner-art"><b>BT Devices Pro</b><span><span data-lang="zh">下载伴侣</span><span data-lang="en">Download</span></span></div>
+                <div class="tiles"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#folder"></use></svg><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#slides"></use></svg><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#pen"></use></svg><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#spark"></use></svg></div>
+                <div class="markup"><b>1</b><b>2</b><strong><span data-lang="zh">标题再醒目些</span><span data-lang="en">Make the title pop</span></strong></div>
+              </div>
+                </div></div>
+              <div class="dock" data-select="switcher">
+              <button data-mode="keynote" aria-pressed="true"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#slides"></use></svg><span data-lang="zh">Keynote</span><span data-lang="en">Keynote</span></button>
+              <button data-mode="vscode" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#code"></use></svg><span data-lang="zh">VS Code</span><span data-lang="en">VS Code</span></button>
+              <button data-mode="finder" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#folder"></use></svg><span data-lang="zh">Finder 文件</span><span data-lang="en">Finder</span></button>
+              <button data-mode="review" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#pen"></use></svg><span data-lang="zh">设计评审</span><span data-lang="en">Review</span></button>
+            </div>
+            </div>
+            <div class="under">
+              <button id="autoplay" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#play"></use></svg><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#pause"></use></svg><span data-lang="zh">自动轮播</span><span data-lang="en">Auto-play</span></button>
+              <span class="binding" role="status"></span>
+            </div>
+          </div>
+          <div class="switch-phone">
+            <button class="phone" data-shot="ppt-laser">
+              <img width="840" height="1826" src="./assets/screenshots/pro-ppt-laser.png" alt="Presenter controls" loading="lazy">
+            </button>
+            <div class="capsule" aria-hidden="true"></div>
+            <button class="preview" data-shot="app-autoswitch"><img loading="lazy" width="34" height="42" src="./assets/screenshots/pro-app-autoswitch.png" alt=""><span data-lang="zh">自动切换规则</span><span data-lang="en">Switching rules</span><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#expand"></use></svg></button>
+          </div>
+        </div>
+        <p class="fine"><span data-lang="zh">Keynote / PowerPoint → 影音演示　·　VS Code / Xcode → 编码宏　·　网页与文档 → 120 Hz 键鼠</span><span data-lang="en">Keynote / PowerPoint → Presenter　·　VS Code / Xcode → Coding macros　·　Web and documents → 120 Hz trackpad</span></p>
+      </section>
+      <section class="extras grid-3">
+        <article><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#headset"></use></svg><h3><span data-lang="zh">耳机和麦克风，一起无线。</span><span data-lang="en">Two-way wireless audio.</span></h3><p><span data-lang="zh">全双工听音与通话，灵动岛查看状态。断线 7 秒后，电脑自动还原默认音频设备。</span><span data-lang="en">Listen and speak in full duplex. Check Dynamic Island for status. Your computer restores its audio devices seven seconds after disconnecting.</span></p></article>
+        <article><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#trackpad"></use></svg><h3><span data-lang="zh">120 Hz，跟手也跟口。</span><span data-lang="en">120 Hz touch. Native voice.</span></h3><p><span data-lang="zh">双指捏合，连续缩放。用熟悉的系统输入法打字，或用语音把任意语言送到电脑光标处。</span><span data-lang="en">Pinch smoothly to zoom. Use your native keyboard or dictate in your language, right at the desktop cursor.</span></p></article>
+        <article><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#game"></use></svg><h3><span data-lang="zh">挥动手腕，或握紧手柄。</span><span data-lang="en">Move, point, play.</span></h3><p><span data-lang="zh">100 Hz 六轴空鼠，抬手就能指向。切换 5 套拟真手柄，直接用蓝牙开玩。</span><span data-lang="en">Aim with a 100 Hz six-axis air mouse or pick one of five gamepad layouts. Play over Bluetooth alone.</span></p></article>
+      </section>
+    </div>
 
     <!-- Pro vs Open Quick Comparison -->
     <section class="section" id="compare">
       <div class="container">
         <div class="section-header">
           <h2>
-            <span data-lang="zh">BT 外设 Pro vs 开源纯蓝牙版一览</span>
-            <span data-lang="en">BT Devices Pro vs Open-Source Edition</span>
+            <span data-lang="zh">Pro 与开源版，怎么选？</span>
+            <span data-lang="en">Pro or open source?</span>
           </h2>
           <p>
             <span data-lang="zh">开源版满足日常免费纯蓝牙键鼠/空鼠/手柄刚需；Pro 版面向需要高效演示、批注、语音打字、无线耳麦与桌面协作的重度用户。</span>
@@ -556,7 +361,7 @@
             <thead>
               <tr>
                 <th><span data-lang="zh">核心能力</span><span data-lang="en">Capability</span></th>
-                <th><span data-lang="zh">开源版（BT 外设）</span><span data-lang="en">Open Edition</span></th>
+                <th><span data-lang="zh">开源版</span><span data-lang="en">Open Edition</span></th>
                 <th><span data-lang="zh">BT 外设 Pro</span><span data-lang="en">BT Devices Pro</span></th>
               </tr>
             </thead>
@@ -578,42 +383,42 @@
               <tr>
                 <td><span data-lang="zh">PPT 演讲套件：120Hz 体感激光笔与聚光灯（Mac &amp; Windows）</span><span data-lang="en">PPT Presenter Suite: 120Hz gyro laser pointer &amp; spotlight (Mac &amp; Win)</span></td>
                 <td class="compare-muted">—</td>
-                <td class="compare-pro"><span data-lang="zh">★ Pro 专属</span><span data-lang="en">★ Pro Exclusive</span></td>
+                <td class="compare-pro"><span data-lang="zh">Pro</span><span data-lang="en">Pro</span></td>
               </tr>
               <tr>
                 <td><span data-lang="zh">10× 实时桌面放大屏幕批注（3 秒消逝笔 / 箭头 / 文字胶囊）</span><span data-lang="en">10× live desktop zoom &amp; screen annotation (3s ink, arrows, callouts)</span></td>
                 <td class="compare-muted">—</td>
-                <td class="compare-pro"><span data-lang="zh">★ Pro 专属</span><span data-lang="en">★ Pro Exclusive</span></td>
+                <td class="compare-pro"><span data-lang="zh">Pro</span><span data-lang="en">Pro</span></td>
               </tr>
               <tr>
                 <td><span data-lang="zh">灵感白板 + 电脑整屏 / 指定单窗口高清抓取与一键自动粘贴</span><span data-lang="en">Whiteboard + full-screen &amp; single-window capture with auto-paste</span></td>
                 <td class="compare-muted">—</td>
-                <td class="compare-pro"><span data-lang="zh">★ Pro 专属</span><span data-lang="en">★ Pro Exclusive</span></td>
+                <td class="compare-pro"><span data-lang="zh">Pro</span><span data-lang="en">Pro</span></td>
               </tr>
               <tr>
                 <td><span data-lang="zh">全双工无线耳机与系统麦克风（Opus / PCM16 + 灵动岛 + 7s 还原）</span><span data-lang="en">Full-duplex wireless headset &amp; mic (Opus/PCM16 + Dynamic Island + 7s restore)</span></td>
                 <td class="compare-muted">—</td>
-                <td class="compare-pro"><span data-lang="zh">★ Pro 专属</span><span data-lang="en">★ Pro Exclusive</span></td>
+                <td class="compare-pro"><span data-lang="zh">Pro</span><span data-lang="en">Pro</span></td>
               </tr>
               <tr>
                 <td><span data-lang="zh">120Hz 原生平滑触控、连续捏合与全语种系统输入法 / 语音直输</span><span data-lang="en">120Hz smooth trackpad, pinch zoom &amp; multilingual System IME / voice</span></td>
                 <td class="compare-muted">—</td>
-                <td class="compare-pro"><span data-lang="zh">★ Pro 专属</span><span data-lang="en">★ Pro Exclusive</span></td>
+                <td class="compare-pro"><span data-lang="zh">Pro</span><span data-lang="en">Pro</span></td>
               </tr>
               <tr>
                 <td><span data-lang="zh">双向剪贴板、拍照扫描 OCR 识字与菜单栏 / 窗口拖拽秒传文件</span><span data-lang="en">Bidirectional clipboard, camera OCR &amp; drag-and-drop file transfer</span></td>
                 <td class="compare-muted">—</td>
-                <td class="compare-pro"><span data-lang="zh">★ Pro 专属</span><span data-lang="en">★ Pro Exclusive</span></td>
+                <td class="compare-pro"><span data-lang="zh">Pro</span><span data-lang="en">Pro</span></td>
               </tr>
               <tr>
                 <td><span data-lang="zh">AI Agent 定制 IP 主题壁纸面板 &amp; 电脑前台应用自动切换</span><span data-lang="en">AI Agent custom themed panels &amp; frontmost-app auto switching</span></td>
                 <td class="compare-muted">—</td>
-                <td class="compare-pro"><span data-lang="zh">★ Pro 专属</span><span data-lang="en">★ Pro Exclusive</span></td>
+                <td class="compare-pro"><span data-lang="zh">Pro</span><span data-lang="en">Pro</span></td>
               </tr>
               <tr>
                 <td><span data-lang="zh">锁屏 / 切后台蓝牙外设持续保活（Background BLE）</span><span data-lang="en">Background BLE peripheral continuity across screen lock</span></td>
                 <td class="compare-muted">—</td>
-                <td class="compare-pro"><span data-lang="zh">★ Pro 专属</span><span data-lang="en">★ Pro Exclusive</span></td>
+                <td class="compare-pro"><span data-lang="zh">Pro</span><span data-lang="en">Pro</span></td>
               </tr>
             </tbody>
           </table>
@@ -627,7 +432,7 @@
         <div class="section-header">
           <h2>
             <span data-lang="zh">免费桌面伴侣下载</span>
-            <span data-lang="en">Free Desktop Companion Downloads</span>
+            <span data-lang="en">Free desktop Companion</span>
           </h2>
           <p>
             <span data-lang="zh">桌面伴侣完全免费，与 Pro iOS App 配套解锁全部增强能力；<strong>Windows 用户尤其强烈建议安装</strong>，同时内置开源版免费蓝牙防断连保活。每版均附 <code>SHA256SUMS.txt</code> 校验摘要。</span>
@@ -639,26 +444,26 @@
           <!-- macOS Companion -->
           <article class="card">
             <div class="card-head">
-              <img class="app-icon-macos" src="./assets/companion-icon-mac.png" alt="macOS Companion Icon" width="60" height="60">
+              <img class="app-icon-macos" src="./assets/companion-icon-mac.png" alt="macOS Companion Icon" width="60" height="60" loading="lazy">
               <div class="card-head-titles">
                 <div class="badge-row" style="margin-bottom: 6px;">
                   <span class="badge badge-blue">macOS 14.0+</span>
                   <span class="badge badge-green">Apple Silicon + Intel</span>
                 </div>
                 <h3>
-                  <span data-lang="zh">Mac 伴侣 · BT Devices Companion</span>
+                  <span data-lang="zh">Mac 伴侣</span>
                   <span data-lang="en">macOS Companion</span>
                 </h3>
               </div>
             </div>
             <p>
-              <span data-lang="zh">原生 Swift 菜单栏应用，支持 Type-C USB / Wi-Fi / AWDL 加密直连、120Hz 触控与语音直输、PPT 激光笔/屏幕批注、菜单栏拖拽快传、免驱 Process Tap 听音及一键安装纯 C <code>BTDevicesAudio.driver</code> 虚拟耳麦；Apple Developer ID 签名公证。</span>
-              <span data-lang="en">Native Swift menu bar app supporting USB/Wi-Fi/AWDL encrypted transport, 120Hz trackpad &amp; IME, PPT laser &amp; live annotation, menu bar file drop, driverless Process Tap audio, and 1-click <code>BTDevicesAudio.driver</code>. Signed &amp; notarized.</span>
+              <span data-lang="zh">菜单栏常驻，拖放即可传文件。支持 USB / Wi-Fi / AWDL、免驱听音与虚拟耳麦。已通过 Apple 签名与公证。</span>
+              <span data-lang="en">Drop files on the menu bar icon. Supports USB, Wi-Fi, AWDL, driverless listening and a virtual headset. Signed and notarized by Apple.</span>
             </p>
             <div class="download-actions">
               <a class="btn btn-primary" data-config-link="releasesUrl" href="#" target="_blank" rel="noopener noreferrer" hidden>
                 <span data-lang="zh">下载 macOS 安装镜像（.dmg）</span>
-                <span data-lang="en">Download macOS Disk Image (.dmg)</span>
+                <span data-lang="en">Download for macOS (.dmg)</span>
                 <span aria-hidden="true">↗</span>
               </a>
               <a class="btn btn-secondary" data-config-link="macMirrorUrl" href="#" target="_blank" rel="noopener noreferrer" hidden>
@@ -681,7 +486,7 @@
           <!-- Windows Companion (Featured) -->
           <article class="card card-win-featured" id="win-companion">
             <div class="card-head">
-              <img class="app-icon-desktop" src="./assets/companion-icon-win.png" alt="Windows Companion Icon" width="56" height="56">
+              <img class="app-icon-desktop" src="./assets/companion-icon-win.png" alt="Windows Companion Icon" width="56" height="56" loading="lazy">
               <div class="card-head-titles">
                 <div class="badge-row" style="margin-bottom: 6px;">
                   <span class="badge badge-pro">
@@ -692,33 +497,24 @@
                   <span class="badge badge-blue">Windows 10 (2004+) / 11</span>
                   <span class="badge badge-green">
                     <span data-lang="zh">x64 · 零运行库</span>
-                    <span data-lang="en">x64 · Zero Runtime</span>
+                    <span data-lang="en">x64 · Self-contained</span>
                   </span>
                 </div>
                 <h3>
-                  <span data-lang="zh">Windows 伴侣 · BTDevicesCompanion</span>
+                  <span data-lang="zh">Windows 伴侣</span>
                   <span data-lang="en">Windows Companion</span>
                 </h3>
               </div>
             </div>
             <p>
-              <span data-lang="zh">.NET 8 自包含发布（无需预装任何运行库），一站式解决 Windows 蓝牙休眠重连痛点并解锁全部 Pro 桌面增强功能：</span>
-              <span data-lang="en">Self-contained .NET 8 build (zero runtime install needed) solving Windows Bluetooth reconnect pain while unlocking all Pro desktop features:</span>
+              <span data-lang="zh">安装包已包含 .NET 8，无需另装运行库。</span>
+              <span data-lang="en">The installer includes .NET 8. No additional runtime needed.</span>
             </p>
-            <ul class="feature-bullets">
-              <li>
-                <span data-lang="zh"><strong>蓝牙防断连保活</strong>：反向 BLE 信标自动唤醒休眠/幽灵 HID 节点，一键修复 Code 10（<strong>对开源版「BT 外设」同样永久免费</strong>，升级 Pro 零重装）</span>
-                <span data-lang="en"><strong>BLE Reconnect Guard</strong>: Reverse-BLE wake beacons automatically revive phantom HID nodes &amp; 1-click Code 10 repair (<strong>free for Open Edition too</strong> — zero reinstall when upgrading to Pro)</span>
-              </li>
-              <li>
-                <span data-lang="zh"><strong>全套 Pro 桌面工作台</strong>：120Hz 触控与捏合、全语种系统输入法/语音直输、PPT 激光笔与实时屏幕批注、灵感白板抓窗、WASAPI 无线耳麦与拖拽传文件</span>
-                <span data-lang="en"><strong>Full Pro Studio</strong>: 120Hz trackpad &amp; pinch, System IME/voice, PPT laser &amp; live annotation, Whiteboard window capture, WASAPI wireless headset &amp; file drop</span>
-              </li>
-            </ul>
+            <p><span data-lang="zh">支持蓝牙休眠保活与一键修复 Code 10，开源版也免费可用。搭配 Pro 解锁演讲、快传、WASAPI 耳麦等全部桌面工具。</span><span data-lang="en">Keep Bluetooth awake and repair Code 10 for free, even with the open edition. Pro adds presentation tools, file transfer and WASAPI audio.</span></p>
             <div class="download-actions">
               <a class="btn btn-primary" data-config-link="releasesUrl" href="#" target="_blank" rel="noopener noreferrer" hidden>
-                <span data-lang="zh">立即下载 Windows 伴侣安装器（.exe）</span>
-                <span data-lang="en">Download Windows Companion Installer (.exe)</span>
+                <span data-lang="zh">下载 Windows 安装包（.exe）</span>
+                <span data-lang="en">Download for Windows (.exe)</span>
                 <span aria-hidden="true">↗</span>
               </a>
               <a class="btn btn-secondary" data-config-link="winMirrorUrl" href="#" target="_blank" rel="noopener noreferrer" hidden>
@@ -747,8 +543,8 @@
             <a class="win-guide-tag" href="#win-companion"><span aria-hidden="true">⊞</span><span data-lang="zh">返回 Windows 下载 ↑</span><span data-lang="en">Windows Download ↑</span></a>
           </h3>
           <p>
-            <span data-lang="zh">首个独立发布的 Windows 安装包暂未购买 EV 证书，首次双击 <code>.exe</code> 如遇到 SmartScreen 蓝屏提示，请先比对 <code>SHA256SUMS.txt</code> 哈希一致，再点击「更多信息 → 仍要运行」即可安全安装：</span>
-            <span data-lang="en">Early unsigned Windows installers may show a Windows SmartScreen prompt on first launch. Verify your download against <code>SHA256SUMS.txt</code> first, then click <strong>More info → Run anyway</strong>:</span>
+            <span data-lang="zh">将安装包与同一官方版本的 <code>SHA256SUMS.txt</code> 放在同一目录，在该目录运行下方命令。Windows 首次运行可能显示 SmartScreen 提示，请查看「更多信息」并核实来源。若来源不明或哈希不符，请勿运行。</span>
+            <span data-lang="en">Save the installer and <code>SHA256SUMS.txt</code> from the same official release in one folder. Run the command there and compare the hash. If Windows SmartScreen appears, select <strong>More info</strong> to check the source. Do not run a file from an unknown source or with a mismatched hash.</span>
           </p>
 
           <div class="grid-2">
@@ -783,7 +579,7 @@
       <div class="container">
         <aside class="sibling-card">
           <div class="sibling-left">
-            <img class="app-icon-ios" src="./assets/app-icon-open.png" alt="BT Devices Open Edition Icon" width="52" height="52">
+            <img class="app-icon-ios" src="./assets/app-icon-open.png" alt="BT Devices Open Edition Icon" width="52" height="52" loading="lazy">
             <div>
               <h3>
                 <span data-lang="zh">想要开源代码自行编译？查看 GPL-3.0 开源仓「BT 外设」</span>
@@ -823,5 +619,13 @@
       </div>
     </div>
   </footer>
+  <dialog id="lightbox" aria-labelledby="caption">
+    <div>
+      <div class="zoom-view" tabindex="0" role="group" aria-describedby="zoom-help"></div>
+      <div id="caption"></div>
+      <small id="zoom-help"><span data-lang="zh">点击图片或按回车缩放</span><span data-lang="en">Click the image or press Enter to zoom</span></small>
+    </div>
+    <button autofocus><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#close"></use></svg><span data-lang="zh">关闭</span><span data-lang="en">Close</span></button>
+  </dialog>
 </body>
 </html>

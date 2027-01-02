@@ -19,6 +19,12 @@ Official public website, privacy policy, support portal, and free Desktop Compan
 - 💬 **Bug Reports & Feature Requests (Issues)**: <https://github.com/weivea/bt-devices-pro/issues>
 - 🆓 **Open-Source Pure-BLE Edition (`BT 外设` · GPL-3.0)**: <https://weivea.github.io/bluetooth-device-open/> · [weivea/bluetooth-device-open](https://github.com/weivea/bluetooth-device-open)
 
+### Interactive product tour
+
+The [home page](./index.html) pairs public iPhone and Mac [screenshots](./assets/screenshots/) with local simulations. The [presentation playground](https://weivea.github.io/bt-devices-pro/#presenter) works with a pointer, touch or arrow keys (Space toggles drawing). The demos do not pair devices, send files or call an AI service.
+
+Preview with `python3 -m http.server 8000 --bind 127.0.0.1` and open `http://127.0.0.1:8000/index.html?lang=en`. No build or CDN is needed. Homepage styles and interactions live in [home.css](./home.css) and [demos.js](./demos.js); release links and language/theme controls are shared via [i18n.js](./i18n.js).
+
 ### Free Desktop Companions
 
 | Platform | Requirements | Distribution Artifacts | Notes |
@@ -44,6 +50,12 @@ Every release includes a `SHA256SUMS.txt` manifest so you can verify file integr
 - 📦 **Mac / Windows 伴侣下载（Releases）**：<https://github.com/weivea/bt-devices-pro/releases>
 - 💬 **问题反馈与建议（Issues）**：<https://github.com/weivea/bt-devices-pro/issues>
 - 🆓 **纯蓝牙开源版（BT 外设 · GPL-3.0）**：<https://weivea.github.io/bluetooth-device-open/> · [weivea/bluetooth-device-open](https://github.com/weivea/bluetooth-device-open)
+
+### 产品互动演示
+
+[首页](./index.html) 将可公开的 iPhone 和 Mac [截图](./assets/screenshots/) 与本地模拟演示配对展示。[演讲画布](https://weivea.github.io/bt-devices-pro/#presenter) 支持鼠标、触屏和方向键，空格控制落笔与抬笔。演示不会实际配对设备、传输文件或调用 AI 服务。
+
+运行 `python3 -m http.server 8000 --bind 127.0.0.1` 后访问 `http://127.0.0.1:8000/index.html?lang=zh`，无需构建或 CDN。首页样式与交互分别位于 [home.css](./home.css) 和 [demos.js](./demos.js)，下载链接与语言、主题控制共用 [i18n.js](./i18n.js)。
 
 ### 免费桌面伴侣一览
 
