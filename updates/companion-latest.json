@@ -1,17 +1,19 @@
 {
   "schemaVersion": 1,
   "version": "1.0.0",
-  "publishedAt": "2027-01-02T04:32:38Z",
+  "publishedAt": "2027-01-02T07:02:47Z",
   "protocolMinor": 3,
   "releasePageUrl": "https://github.com/weivea/bt-devices-pro/releases/tag/v1.0.0",
   "releaseNotes": {
     "zh": [
       "内置方案 B 应用内版本检测与一键安全升级（ECDSA P-256 验签 + SHA-256 校验，24 小时静默检测与手动检查更新）",
+      "Agent Panel API 目录（/api/v1/catalog）新增 voiceDictation 语音输入组件注册，全面适配 iOS Vibe Coding 与语音听写面板",
       "新增跨 UIPI 管理员窗口文件拖放、实时文件传输进度条（2 秒滑动窗口测速、单文件 200 MB 上限与传输中忙碌锁）",
       "全面对齐 Companion Protocol v1.3：解耦 PPT 激光/聚光灯批注、管理员窗口 0ms 探测与零弹窗计划任务自启、全双工无线耳麦与免驱听音"
     ],
     "en": [
       "Built-in Scheme B in-app update check & verified 1-click upgrade (ECDSA P-256 manifest signature + SHA-256 check, 24h throttled auto-check & manual trigger)",
+      "Registered voiceDictation module in local Agent Panel API catalog (/api/v1/catalog) for iOS Vibe Coding & voice dictation workflows",
       "Added cross-UIPI Admin Mode file drag-drop, real-time bulk transfer progress bar (2 s sliding-window speed, single-file 200 MB cap & active-transfer lock)",
       "Full Companion Protocol v1.3 support: decoupled PPT laser/spotlight annotation, Admin Mode 0 ms detection & zero-UAC scheduled autostart, full-duplex wireless audio"
     ]
@@ -19,8 +21,8 @@
   "macos": {
     "minOS": "14.0",
     "fileName": "BTDevicesCompanion-v1.0.0-macOS.dmg",
-    "sizeBytes": 8211010,
-    "sha256": "72d6e10e858344a6e210d228d6119b2c696659bdfff0c9906a0c049a71981acb",
+    "sizeBytes": 8211067,
+    "sha256": "85886342fc2dde5a29515418d4bdca4c52bb23d3e014136e76aa7a7aa280008b",
     "urls": [
       "https://github.com/weivea/bt-devices-pro/releases/download/v1.0.0/BTDevicesCompanion-v1.0.0-macOS.dmg"
     ]
@@ -28,8 +30,8 @@
   "windows": {
     "minOS": "10.0.19041",
     "fileName": "BTDevicesCompanion-Setup-v1.0.0-win-x64.exe",
-    "sizeBytes": 55375806,
-    "sha256": "cf3a4b99764c3dda8d0d817c7df4ef974bfa455224b18826e1fe05637a538658",
+    "sizeBytes": 55394996,
+    "sha256": "6e7ea037685d9e48d52f4e715c120adbab138e25e53fc15f1f7812c65fcead81",
     "urls": [
       "https://github.com/weivea/bt-devices-pro/releases/download/v1.0.0/BTDevicesCompanion-Setup-v1.0.0-win-x64.exe"
     ]
