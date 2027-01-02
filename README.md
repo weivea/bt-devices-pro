@@ -25,7 +25,10 @@ The [home page](./index.html) pairs public iPhone and Mac [screenshots](./assets
 
 Preview with `python3 -m http.server 8000 --bind 127.0.0.1` and open `http://127.0.0.1:8000/index.html?lang=en`. No build or CDN is needed. Homepage styles and interactions live in [home.css](./home.css) and [demos.js](./demos.js); release links and language/theme controls are shared via [i18n.js](./i18n.js).
 
-[Vibe Coding](./index.html?lang=en#vibe-coding) follows a download card from a dictated brief to UI feedback, an OCR error report and a test review. Select any step to replay it, or switch between OCR and a paper sketch in step three. The chat, diff and test output are illustrative; the page never accesses your microphone, camera or IDE.
+- [Companion voice input](./index.html?lang=en#voice): hold the voice key for 0.4 seconds or longer and release to type, or slide up to cancel. Tap to preview, pause, edit and resume. Compare Send with Send ↵. Keyboard: hold Space, Esc to cancel.
+- [Vibe Coding](./index.html?lang=en#vibe-coding): inspect the built-in 5×12 portrait and 12×5 landscape panels. The [four-step walkthrough](./index.html?lang=en#coding-workflow) follows a download card from dictation to UI feedback, an OCR error report or sketch, and a test review.
+
+The page uses sample dictation and simulated agent responses. It does not access a microphone, camera or IDE, run commands or send text to another device.
 
 ### Free Desktop Companions
 
@@ -59,7 +62,10 @@ Every release includes a `SHA256SUMS.txt` manifest so you can verify file integr
 
 运行 `python3 -m http.server 8000 --bind 127.0.0.1` 后访问 `http://127.0.0.1:8000/index.html?lang=zh`，无需构建或 CDN。首页样式与交互分别位于 [home.css](./home.css) 和 [demos.js](./demos.js)，下载链接与语言、主题控制共用 [i18n.js](./i18n.js)。
 
-[Vibe Coding](./index.html?lang=zh#vibe-coding) 以一张下载卡片为例，演示口述需求、圈画 UI、OCR 提取报错和切回 IDE 检查测试结果。点选任一步即可重播，第三步还可切换到纸上草图。对话、Diff 与测试输出均为示例，网页不会访问麦克风、摄像头或 IDE。
+- [伴侣快捷语音输入](./index.html?lang=zh#voice)：按住语音键至少 0.4 秒，松手输入，上滑取消；轻点打开听写卡，停麦、编辑、续说，体验「发送」和「发 ↵」的区别。键盘可按住空格，按 Esc 取消。
+- [Vibe Coding](./index.html?lang=zh#vibe-coding)：查看内置的 5×12 竖屏与 12×5 横屏控台。[四步实战](./index.html?lang=zh#coding-workflow) 以下载卡片为例，演示口述需求、白板圈改、OCR 报错或草图输入和检查测试结果。
+
+网页使用预设听写文本与模拟的 Agent 回复，不访问麦克风、摄像头或 IDE，不执行命令，也不会将文字发送到其他设备。
 
 ### 免费桌面伴侣一览
 

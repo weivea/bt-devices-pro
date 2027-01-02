@@ -5,6 +5,10 @@
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const t = (zh, en) => document.documentElement.dataset.lang === 'zh' ? zh : en;
   const shots = {
+    'voice-ptt': ['快捷语音 · 长按对讲', 'Voice input · Push to talk'],
+    'voice-card': ['快捷语音 · 编辑卡片', 'Voice input · Editable card'],
+    'vibe-coding': ['Vibe Coding · 竖屏', 'Vibe Coding · Portrait'],
+    'vibe-coding-landscape': ['Vibe Coding · 横屏', 'Vibe Coding · Landscape'],
     'combo-transfer': ['键鼠与快传', 'Trackpad and transfer'],
     'file-inbox': ['文件收件箱', 'File inbox'],
     'ppt-laser': ['演讲控制台', 'Presenter controls'],
@@ -89,13 +93,180 @@
   function showcase(mode) {
     const desktops = {
       'combo-transfer': 'companion', 'ppt-laser': 'ppt-overlay', whiteboard: 'whiteboard-paste',
-      'agent-theme': 'companion', 'ble-connections': 'pairing-qr'
+      'voice-ptt': 'companion', 'agent-theme': 'companion', 'ble-connections': 'pairing-qr'
     };
     changeShot('.hardware .phone', mode);
     changeShot('.laptop-scene', desktops[mode]);
-    $('.signal span').textContent = ({ 'agent-theme': 'Agent', whiteboard: '⌘ V', 'ble-connections': 'mTLS' })[mode] || '120 Hz';
+    const voice = mode === 'voice-ptt';
+    $('.connection span').textContent = voice ? 'Wi-Fi' : 'BLE HID';
+    $('.connection use').setAttribute('href', voice ? './assets/ui.svg#wifi' : './assets/ui.svg#bluetooth');
+    $('.signal use').setAttribute('href', voice ? './assets/ui.svg#mic' : './assets/ui.svg#wifi');
+    $('.signal span').textContent = ({ 'voice-ptt': '0.4 s', 'agent-theme': 'Agent', whiteboard: '⌘ V', 'ble-connections': 'mTLS' })[mode] || '120 Hz';
     reveal($('.signal'));
   }
+
+  function setupVoice() {
+    const section = $('#voice');
+    const key = $('#voice-key');
+    const language = $('#voice-language');
+    const card = $('#voice-card');
+    const draft = card.querySelector('textarea');
+    const pause = $('#voice-pause');
+    const output = $('#voice-output');
+    const samples = {
+      zh: ['帮我把下载卡片改成窄屏纵向排列，', '无发布版本时显示「即将推出」。', '再跑一下单元测试。'],
+      en: ['Stack the download card on narrow screens. ', 'Show “Coming soon” if there’s no release yet.', ' Run the unit tests, too.'],
+      yue: ['幫我將下載卡片喺窄螢幕上打直排，', '未有版本就顯示「即將推出」。', '再跑一次單元測試。']
+    };
+    const statuses = {
+      ready: ['电脑光标 · 等待输入', 'Desktop cursor · Ready'],
+      hold: ['聆听中 · 松开发送', 'Listening · Release to send'],
+      cancel: ['松手取消', 'Release to cancel'],
+      card: ['聆听中 · 实时预览', 'Listening · Live preview'],
+      edit: ['已停麦 · 点文字编辑', 'Paused · Tap text to edit'],
+      sent: ['已输入电脑 · 未回车', 'Typed on desktop · No Enter'],
+      enter: ['已输入电脑并回车 ↵', 'Typed on desktop + Enter ↵'],
+      cancelled: ['已取消 · 未发送', 'Cancelled · Nothing sent']
+    };
+    const state = () => section.dataset.voice;
+    const locale = () => language.value === 'auto' ? t('zh', 'en') : language.value;
+    const phrases = () => samples[locale()];
+    const holdMs = 400;
+    let press, holdTimer, phraseTimer;
+    let prefix = '';
+
+    function render(next) {
+      section.dataset.voice = next;
+      const editing = next === 'edit' || next === 'card';
+      const held = next === 'hold' || next === 'cancel';
+      key.setAttribute('aria-pressed', held || next === 'card');
+      $('#voice-key-label').textContent = held ? t('聆听中', 'Listening') : t('语音输入', 'Voice input');
+      $('#voice-status').textContent = t(...statuses[next]);
+      pause.textContent = next === 'card' ? t('停麦', 'Pause') : t('续说', 'Resume');
+      card.hidden = language.hidden = !editing;
+      draft.readOnly = next !== 'edit';
+      output.hidden = editing;
+      output.textContent = held || next === 'sent' || next === 'enter' ? draft.value : '';
+      language.setAttribute('aria-label', t('听写语种', 'Dictation language'));
+      const lang = language.querySelector(`[value="${locale()}"]`).textContent;
+      $('#voice-engine-label').textContent = lang + t(' · 端侧语音示例', ' · On-device demo');
+      draft.setAttribute('aria-label', t('听写示例文本', 'Sample dictation'));
+      updateSendButtons();
+    }
+    function updateSendButtons() {
+      $('#voice-send').disabled = $('#voice-enter').disabled = !draft.value.trim();
+    }
+    function listen(next) {
+      clearTimeout(phraseTimer);
+      const [first, second, extra] = phrases();
+      if (state() === 'edit') prefix = draft.value;
+      else if (state() !== 'card') prefix = '';
+      draft.value = prefix ? (prefix + extra).slice(0, draft.maxLength) : first;
+      render(next);
+      if (prefix) return;
+      phraseTimer = setTimeout(() => {
+        draft.value += second;
+        render(state());
+      }, 650);
+    }
+    function finish(next) {
+      clearTimeout(phraseTimer);
+      clearTimeout(holdTimer);
+      press = null;
+      if (next === 'cancelled') draft.value = '';
+      if (state() === 'hold' && next === 'sent') {
+        draft.value = draft.value.trim().replace(/，$/, '。');
+      }
+      if (!card.hidden && next !== 'edit' && section.contains(document.activeElement)) {
+        key.focus({ preventScroll: true });
+      }
+      render(next);
+    }
+    function togglePause() {
+      if (state() === 'card') finish('edit');
+      else listen('card');
+    }
+    function begin(id, y) {
+      if (press) return;
+      if (!card.hidden) return togglePause();
+      const headroom = key.getBoundingClientRect().top - $('.site-header').getBoundingClientRect().bottom;
+      section.classList.toggle('voice-inline', headroom < 220);
+      press = { id, y, start: performance.now(), cancel: false };
+      holdTimer = setTimeout(() => listen(press.cancel ? 'cancel' : 'hold'), holdMs);
+    }
+    function release(id) {
+      if (press?.id !== id) return;
+      const { cancel, start } = press;
+      clearTimeout(holdTimer);
+      press = null;
+      if (cancel) return finish('cancelled');
+      if (state() === 'hold' || performance.now() - start >= holdMs) {
+        if (state() !== 'hold') listen('hold');
+        finish('sent');
+      } else {
+        listen('card');
+      }
+    }
+    function abort() {
+      if (press) finish('cancelled');
+    }
+    key.addEventListener('pointerdown', event => {
+      if (!event.isPrimary || event.button !== 0 || press) return;
+      key.setPointerCapture(event.pointerId);
+      begin(event.pointerId, event.clientY);
+    });
+    function trackSlide(event) {
+      if (press?.id !== event.pointerId) return;
+      const cancel = press.y - event.clientY >= 42;
+      if (press.cancel === cancel) return;
+      press.cancel = cancel;
+      if (state() === 'hold' || state() === 'cancel') render(cancel ? 'cancel' : 'hold');
+    }
+    key.addEventListener('pointermove', trackSlide);
+    key.addEventListener('pointerup', event => {
+      trackSlide(event);
+      release(event.pointerId);
+    });
+    key.addEventListener('lostpointercapture', event => {
+      if (press?.id === event.pointerId) abort();
+    });
+    key.addEventListener('pointercancel', abort);
+    key.addEventListener('contextmenu', event => event.preventDefault());
+    key.addEventListener('keydown', event => {
+      if (event.key !== ' ') return;
+      event.preventDefault();
+      if (!event.repeat) begin('keyboard');
+    });
+    key.addEventListener('keyup', event => {
+      if (event.key === ' ') release('keyboard');
+    });
+    key.addEventListener('click', event => {
+      // Enter and assistive technology activate the button without a pointer gesture.
+      if (event.detail !== 0 || press) return;
+      if (card.hidden) listen('card');
+      else togglePause();
+    });
+    key.addEventListener('blur', abort);
+    window.addEventListener('blur', abort);
+    section.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && (press || !card.hidden)) finish('cancelled');
+    });
+    pause.onclick = togglePause;
+    draft.oninput = updateSendButtons;
+    language.onchange = () => {
+      if (state() === 'card') listen('card');
+    };
+    $('#voice-cancel').onclick = () => finish('cancelled');
+    $('#voice-send').onclick = () => finish('sent');
+    $('#voice-enter').onclick = () => finish('enter');
+    return () => {
+      language.options[0].textContent = t('自动', 'Auto');
+      language.options[1].textContent = t('普通话', 'Mandarin');
+      language.options[3].textContent = t('粤语', 'Cantonese');
+      render(state());
+    };
+  }
+  const translateVoice = setupVoice();
 
   const pairing = $('#pairing');
   function links(mode) {
@@ -242,7 +413,7 @@
 
   const apps = {
     keynote: ['Keynote', 'Keynote', 'ppt-laser', '影音演示', 'Presenter'],
-    vscode: ['VS Code', 'VS Code', 'agent-theme', '编码宏', 'Coding macros'],
+    vscode: ['VS Code', 'VS Code', 'vibe-coding', 'Vibe Coding', 'Vibe Coding'],
     finder: ['Finder', 'Finder', 'combo-transfer', '键鼠一体', 'Trackpad'],
     review: ['设计评审', 'Design review', 'whiteboard', '灵感白板', 'Whiteboard']
   };
@@ -291,7 +462,7 @@
   const vibeStage = $('#vibe-coding');
   const workflows = {
     dictate: {
-      shot: 'combo-transfer', icon: 'mic', shortcut: '',
+      shot: 'voice-card', icon: 'mic', shortcut: '',
       brief: ['做一张下载卡片。|桌面用 Flex 横排，|窄屏把按钮移到标题下面，|不要横向滚动。',
               'Build a download card. |Use flexbox on desktop. |On narrow screens, stack the button |below the title without horizontal scrolling.'],
       reply: ['窄屏改用纵向布局，桌面保持横排。', 'I’ll stack the controls on small screens and keep the desktop layout.'],
@@ -316,7 +487,7 @@
       diff: ['<Placeholder />', '<DownloadCard />']
     },
     ide: {
-      shot: 'agent-theme', icon: 'headset', shortcut: '150 ms',
+      shot: 'vibe-coding', icon: 'headset', shortcut: '150 ms',
       brief: ['跑一下卡片单测，给我看 Diff。先别提交。', 'Run the card tests and show me the diff. Don’t commit yet.'],
       reply: ['补了空版本用例。测试通过，等你确认。', 'Added a missing-release test. Tests passed. Ready for review.'],
       diff: ['it.todo("no release")', 'it("no release", checkSoon)']
@@ -338,7 +509,7 @@
     $('.vibe-log').hidden = !ocr;
     $('.vibe-soon').hidden = !ocr;
     $('.vibe-download').hidden = ocr;
-    changeShot('#vibe-coding .phone', step.shot);
+    changeShot('.vibe-handset .phone', step.shot);
     $('.vibe-input use').setAttribute('href', `./assets/ui.svg#${step.icon}`);
     $('.vibe-shortcut').textContent = step.shortcut;
     vibeStage.querySelectorAll('[data-for]').forEach(item => item.hidden = item.dataset.for !== vibeStage.dataset.state);
@@ -410,6 +581,7 @@
     $('#slide-title').textContent = t('季度增长报告', 'Quarterly growth');
     $('#slide-subtitle').textContent = t('Q4 · 同比增长', 'Q4 · Year over year');
     slide.setAttribute('aria-label', t('交互式季度增长报告幻灯片', 'Interactive quarterly growth slide'));
+    translateVoice();
     board($('#board').dataset.state, false);
     transfer($('#transfer').dataset.state, false);
     agent($('#agent').dataset.state, false);
@@ -428,6 +600,6 @@
         observer.unobserve(entry.target);
       });
     }, { rootMargin: '0px 0px 45px' });
-    document.querySelectorAll('.story, .theater, .extras, .section, .vibe-chat').forEach(section => observer.observe(section));
+    document.querySelectorAll('.voice-feature, .story, .theater, .extras, .section, .vibe-chat').forEach(section => observer.observe(section));
   }
 })();

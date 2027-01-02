@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>BT 外设 Pro · 无线蓝牙外设与桌面生产力中枢</title>
-  <meta name="description" content="BT 外设 Pro：无需电脑软件即可纯蓝牙直连五大平台，搭配免费加密 Mac / Windows 伴侣解锁 120Hz 触控、语音直输、屏幕批注与无线耳麦。">
+  <meta name="description" content="用 iPhone 或 iPad 蓝牙直连五大平台，搭配免费 Mac / Windows 伴侣体验快捷语音直输、横竖屏 Vibe Coding 控台、120 Hz 触控与实时批注。">
   <link rel="icon" type="image/png" href="./assets/favicon-32.png">
   <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
   <link rel="stylesheet" href="./styles.css">
@@ -15,8 +15,8 @@
 <body
   data-title-zh="BT 外设 Pro · 无线蓝牙外设与桌面生产力中枢"
   data-title-en="BT Devices Pro · Wireless BLE HID & Encrypted Desktop Studio"
-  data-desc-zh="免装软件即可纯蓝牙直连的无线键鼠、空鼠与手柄；搭配可选 Mac / Windows 伴侣解锁 120Hz 触控、系统输入法、屏幕批注与无线耳麦。"
-  data-desc-en="Standalone BLE HID keyboard, trackpad, air mouse, and gamepads — plus an optional encrypted Mac & Windows Companion for 120Hz trackpad, System IME, wireless audio, and live screen annotation."
+  data-desc-zh="用 iPhone 或 iPad 蓝牙直连五大平台，搭配免费 Mac / Windows 伴侣体验快捷语音直输、横竖屏 Vibe Coding 控台、120 Hz 触控与实时批注。"
+  data-desc-en="Turn your iPhone or iPad into a Bluetooth keyboard and trackpad. Add the free Mac or Windows Companion for push-to-talk dictation, built-in Vibe Coding panels, 120 Hz touch and live markup."
 >
   <header class="site-header">
     <div class="container header-inner">
@@ -64,10 +64,13 @@
             <span>iOS 17+</span>
           </div>
           <h1><span data-lang="zh">一部手机，<br><em>掌控整个桌面。</em></span><span data-lang="en">One phone.<br><em>Full control.</em></span></h1>
-          <p><span data-lang="zh">把 iPhone 或 iPad 变成无线键鼠、演讲激光笔和手柄。蓝牙直连，免装驱动；配合桌面伴侣，还能跨屏传文件、实时批注，或<a href="#vibe-coding">用语音和白板指挥 AI 编程</a>。</span><span data-lang="en">Turn your iPhone or iPad into a wireless trackpad, keyboard, presenter and gamepad. Pair over Bluetooth. Add the Companion to transfer files, mark up your screen and <a href="#vibe-coding">guide your coding agent by voice and sketch</a>.</span></p>
+          <p>
+            <span data-lang="zh">把 iPhone 或 iPad 变成无线键鼠、演讲激光笔和手柄。蓝牙直连，免装驱动。配合桌面伴侣，按住说话，松手输入电脑，还能用两套内置的 <a href="#vibe-coding">Vibe Coding 控台</a>。</span>
+            <span data-lang="en">Use your iPhone or iPad as a Bluetooth keyboard, trackpad, presenter or gamepad. Add the Companion to dictate straight to your computer and use two built-in <a href="#vibe-coding">Vibe Coding panels</a>.</span>
+          </p>
           <div class="actions">
             <a class="btn btn-primary" href="#downloads"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#download"></use></svg><span data-lang="zh">下载免费桌面伴侣</span><span data-lang="en">Get free Companion</span></a>
-            <a class="btn btn-secondary" href="#presenter"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#play"></use></svg><span data-lang="zh">体验互动演示</span><span data-lang="en">Try the demo</span></a>
+            <a class="btn btn-secondary" href="#voice"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#mic"></use></svg><span data-lang="zh">体验语音演示</span><span data-lang="en">Try voice input</span></a>
           </div>
           <div class="pricing"><span data-lang="zh">纯蓝牙永久免费 · Pro 一次买断，无订阅</span><span data-lang="en">Free Bluetooth · One-time Pro upgrade · No subscription</span></div>
           <div class="hosts">
@@ -79,7 +82,7 @@
           </div>
         </div>
 
-        <div class="showcase" data-state="combo-transfer">
+        <div class="showcase" data-state="voice-ptt">
           <div class="hardware">
             <div class="orbit" aria-hidden="true"></div>
             <div class="laptop">
@@ -87,6 +90,10 @@
                 <div class="menubar" aria-hidden="true"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#apple"></use></svg><b>BT Devices</b><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#wifi"></use></svg>9:41</div>
                 <button class="laptop-scene" data-shot="companion">
                   <img src="./assets/screenshots/desktop-mac-companion.png" width="1440" height="919" loading="eager" alt="Mac Companion">
+                  <span class="hero-transcript">
+                    <strong><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#mic"></use></svg><span data-lang="zh">松手后 · 电脑输入框</span><span data-lang="en">On release · Desktop input</span></strong>
+                    <span data-lang="zh">帮我把下载卡片改成窄屏纵向排列，无发布版本时显示即将推出。</span><span data-lang="en">Stack the card on narrow screens. Show “Coming soon” if there’s no release yet.</span>
+                  </span>
                   <span class="transfer-note">
                     <span class="thumbnail"></span>
                     <span><b><span data-lang="zh">发布会主视觉_v3.png</span><span data-lang="en">Keynote_v3.png</span></b>
@@ -97,14 +104,15 @@
                 <div class="mini-dock" aria-hidden="true"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#folder"></use></svg><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#browser"></use></svg><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#slides"></use></svg><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#code"></use></svg><img width="28" height="28" src="./assets/app-icon-pro.png" alt=""><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#image"></use></svg></div>
               </div>
             </div>
-            <button class="phone" data-shot="combo-transfer">
-              <img width="840" height="1826" src="./assets/screenshots/pro-combo-transfer.png" alt="Trackpad &amp; transfer" loading="eager" fetchpriority="high">
+            <button class="phone" data-shot="voice-ptt">
+              <img width="840" height="1826" src="./assets/screenshots/pro-voice-ptt.png" alt="Push-to-talk" loading="eager" fetchpriority="high">
             </button>
-            <span class="connection"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#bluetooth"></use></svg><span>BLE HID</span><i></i></span>
-            <span class="signal"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#wifi"></use></svg><span>120 Hz</span></span>
+            <span class="connection"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#wifi"></use></svg><span>Wi-Fi</span><i></i></span>
+            <span class="signal"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#mic"></use></svg><span>0.4 s</span></span>
           </div>
           <div class="scene-tabs" data-select="showcase">
-              <button data-mode="combo-transfer" aria-pressed="true"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#trackpad"></use></svg><span data-lang="zh">键鼠快传</span><span data-lang="en">Trackpad</span></button>
+              <button data-mode="voice-ptt" aria-pressed="true"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#mic"></use></svg><span data-lang="zh">语音</span><span data-lang="en">Voice</span></button>
+              <button data-mode="combo-transfer" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#trackpad"></use></svg><span data-lang="zh">键鼠快传</span><span data-lang="en">Trackpad</span></button>
               <button data-mode="ppt-laser" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#slides"></use></svg><span data-lang="zh">演讲</span><span data-lang="en">Slides</span></button>
               <button data-mode="whiteboard" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#pen"></use></svg><span data-lang="zh">白板</span><span data-lang="en">Board</span></button>
               <button data-mode="agent-theme" aria-pressed="false"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#spark"></use></svg><span data-lang="zh">AI 定制</span><span data-lang="en">AI</span></button>
@@ -125,6 +133,65 @@
     </aside>
 
     <div id="pro-features" class="container">
+      <section class="voice-feature" id="voice" data-voice="ready" aria-labelledby="voice-title">
+        <div class="voice-head">
+          <div class="chapter"><span>PRO</span><span data-lang="zh">伴侣快捷语音输入</span><span data-lang="en">Companion voice input</span></div>
+          <h2 id="voice-title"><span data-lang="zh">按住说，松手发。<br>想改字，轻点就好。</span><span data-lang="en">Hold to talk. <br>Tap to edit.</span></h2>
+          <p><span data-lang="zh">不用调出系统键盘。在面板上按住 2×2 语音键至少 0.4 秒，顶部实时显示字幕。松手把文字送到电脑光标处，上滑取消。</span><span data-lang="en">Skip the keyboard. Hold the 2×2 voice key for at least 0.4 seconds to see live captions at the top. Release to type at your computer’s cursor, or slide up to cancel.</span></p>
+          <p><span data-lang="zh">轻点则从底部打开听写卡，留出上方的 120 Hz 触控板。停麦后点文字微调，或续说几句。「发送」只输入文字，「发 ↵」自动追加回车。</span><span data-lang="en">Tap for a floating card below the 120 Hz trackpad. Pause, tap the text to edit or keep dictating. Send inserts the text. Send ↵ also presses Enter.</span></p>
+        </div>
+        <div class="studio voice-shots">
+          <figure>
+            <button class="phone" data-shot="voice-ptt"><img width="840" height="1826" loading="lazy" src="./assets/screenshots/pro-voice-ptt.png" alt="Push to talk"></button>
+            <figcaption><span data-lang="zh">长按 · 顶部字幕</span><span data-lang="en">Hold · Live captions</span></figcaption>
+          </figure>
+          <figure>
+            <button class="phone" data-shot="voice-card"><img width="840" height="1826" loading="lazy" src="./assets/screenshots/pro-voice-card.png" alt="Editable voice card"></button>
+            <figcaption><span data-lang="zh">轻点 · 底部卡片</span><span data-lang="en">Tap · Edit card</span></figcaption>
+          </figure>
+        </div>
+        <div class="voice-demo">
+          <div class="voice-line">
+            <button id="voice-key" aria-describedby="voice-guide" aria-pressed="false">
+              <svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#mic"></use></svg>
+              <span id="voice-key-label"><span data-lang="zh">语音输入</span><span data-lang="en">Voice input</span></span>
+            </button>
+            <div id="voice-guide"><strong><span data-lang="zh">试试轻点或按住</span><span data-lang="en">Try a tap or a hold</span></strong>
+              <small><span data-lang="zh">使用示例文字，不录音 · 空格操作，Esc 取消</span><span data-lang="en">Sample text, no recording · Space to try, Esc to cancel</span></small>
+            </div>
+          </div>
+          <div class="voice-hint" aria-hidden="true">
+            <svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#arrow"></use></svg>
+            <span data-lang="zh">上滑取消，滑回继续</span><span data-lang="en">Slide up to cancel, back down to continue</span>
+          </div>
+          <div class="voice-monitor">
+            <div class="voice-line">
+              <strong id="voice-status" role="status"><span data-lang="zh">电脑光标 · 等待输入</span><span data-lang="en">Desktop cursor · Ready</span></strong>
+              <span class="voice-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              <select id="voice-language" hidden>
+                <option value="auto">Auto</option><option value="zh">中文</option><option value="en">English</option><option value="yue">粤语</option>
+              </select>
+            </div>
+            <div id="voice-output"></div>
+            <small id="voice-engine-label"></small>
+            <div id="voice-card" hidden>
+              <textarea rows="3" maxlength="600" autocomplete="off" spellcheck="false" readonly></textarea>
+              <div class="voice-actions">
+                <button id="voice-cancel"><span data-lang="zh">取消</span><span data-lang="en">Cancel</span></button>
+                <button id="voice-pause"></button>
+                <button id="voice-send"><span data-lang="zh">发送</span><span data-lang="en">Send</span></button>
+                <button id="voice-enter"><span data-lang="zh">发 ↵</span><span data-lang="en">Send ↵</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="fine voice-engine">
+          <svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#shield"></use></svg>
+          <span data-lang="zh">自动加标点，整理中英空格。可选自动、普通话、英语或粤语。iOS 26+ 优先使用端侧 SpeechAnalyzer，支持本地 AI 整理口语；旧版回退至 SFSpeechRecognizer，优先端侧识别。<a href="#vibe-coding">查看内置编程控台 ↓</a></span>
+          <span data-lang="en">Automatic punctuation and Chinese–English spacing. Choose Auto, Mandarin, English or Cantonese. iOS 26+ prioritizes on-device SpeechAnalyzer and offers local AI cleanup. Earlier versions use SFSpeechRecognizer, preferring on-device recognition. <a href="#vibe-coding">Explore the coding panels ↓</a></span>
+        </p>
+      </section>
+
       <section class="story" id="links" data-state="dual">
         <div class="story-copy">
           <div class="chapter"><span>01</span><span data-lang="zh">双链路连接</span><span data-lang="en">Dual connection</span></div>
@@ -333,17 +400,49 @@
             <button class="preview" data-shot="app-autoswitch"><img loading="lazy" width="34" height="42" src="./assets/screenshots/pro-app-autoswitch.png" alt=""><span data-lang="zh">自动切换规则</span><span data-lang="en">Switching rules</span><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#expand"></use></svg></button>
           </div>
         </div>
-        <p class="fine"><span data-lang="zh">Keynote / PowerPoint → 影音演示　·　VS Code / Xcode → 编码宏　·　网页与文档 → 120 Hz 键鼠</span><span data-lang="en">Keynote / PowerPoint → Presenter　·　VS Code / Xcode → Coding macros　·　Web and documents → 120 Hz trackpad</span></p>
+        <p class="fine"><span data-lang="zh">Keynote / PowerPoint → 影音演示　·　VS Code / Xcode → Vibe Coding　·　网页与文档 → 120 Hz 键鼠</span><span data-lang="en">Keynote / PowerPoint → Presenter　·　VS Code / Xcode → Vibe Coding　·　Web and documents → 120 Hz trackpad</span></p>
       </section>
 
       <section class="theater" id="vibe-coding" data-state="dictate" aria-labelledby="vibe-title">
         <div class="chapter"><span>07</span>Vibe Coding</div>
-        <h2 id="vibe-title"><span data-lang="zh">让手机成为你的 AI 编程副驾驶。</span><span data-lang="en">Talk to your desktop coding agent.</span></h2>
+        <h2 id="vibe-title"><span data-lang="zh">拿起是话筒，<span>横放是编程控台。</span></span><span data-lang="en">In your hand or beside your keyboard.</span></h2>
         <p>
-          <span data-lang="zh">和 GitHub Copilot、Claude Code、Cursor、Codex 或 VS Code 里的 Agent 一起改一张下载卡片。从口述需求到看 Diff，试试这四步。</span>
-          <span data-lang="en">Build a download card with GitHub Copilot, Claude Code, Cursor, Codex or agents in VS Code. Try all four steps, from the first prompt to the final diff.</span>
+          <span data-lang="zh">两套 Vibe Coding 面板随应用内置，打开就能用。支持自定义 JSON 布局，也能一键恢复默认。</span>
+          <span data-lang="en">Two built-in Vibe Coding panels work out of the box. No AI setup required. Customize the JSON layouts or restore the defaults in a tap.</span>
         </p>
-        <div class="tools vibe-tools" data-select="vibe" role="group" aria-labelledby="vibe-title">
+        <div class="studio coding-decks">
+          <figure>
+            <button class="phone" data-shot="vibe-coding">
+              <img loading="lazy" width="840" height="1826" src="./assets/screenshots/pro-vibe-coding.png" alt="Vibe Coding portrait panel">
+            </button>
+            <figcaption>5 × 12 <span data-lang="zh">竖屏</span><span data-lang="en">Portrait</span></figcaption>
+          </figure>
+          <figure>
+            <button class="phone landscape" data-shot="vibe-coding-landscape">
+              <img loading="lazy" width="1440" height="662" src="./assets/screenshots/pro-vibe-coding-landscape.png" alt="Vibe Coding landscape panel">
+            </button>
+            <figcaption>12 × 5 <span data-lang="zh">横屏</span><span data-lang="en">Landscape</span></figcaption>
+          </figure>
+        </div>
+        <div class="notes deck-notes">
+          <p>
+            <strong><span data-lang="zh">竖屏 · 一只手跟进迭代</span><span data-lang="en">Portrait · Keep one hand free</span></strong>
+            <span data-lang="zh">上方是 120 Hz 触控板，下方是大语音键和灵感白板。⇧Tab 切模式，⇧↵ 换行，⌃C 停止。接受、拒绝、继续，或双击 Esc 回退，都有专键。</span>
+            <span data-lang="en">A 120 Hz trackpad sits above voice and Whiteboard. Switch modes with Shift+Tab, insert a line break with Shift+Enter or stop with Ctrl+C. Dedicated keys accept, reject, continue or send Esc twice to go back.</span>
+          </p>
+          <p>
+            <strong><span data-lang="zh">横屏 · 键盘旁的快捷键区</span><span data-lang="en">Landscape · A shortcut deck for your desk</span></strong>
+            <span data-lang="zh">左手触控、听写或画白板，右手点按 /plan、/compact、/diff、/clear。审批时选「1 允许」「2 总是」，还可一键输入「先给方案」「跑测修绿」。</span>
+            <span data-lang="en">Track, dictate or sketch on the left. On the right, tap /plan, /compact, /diff or /clear. Choose “1 Allow” or “2 Always” at a prompt, or request a plan or a test fix.</span>
+          </p>
+        </div>
+        <p class="fine"><span data-lang="zh">两套控台都内置 AI 话术库、CLI 与审批、IDE 与预览、伴侣工具四个子面板。指令和快捷键的效果取决于当前应用。</span><span data-lang="en">Both include four subpanels: AI prompts, CLI &amp; approvals, IDE &amp; preview and Companion tools. Shortcuts depend on the active app.</span></p>
+        <h3 id="coding-workflow"><span data-lang="zh">从口述需求到看 Diff，试试这四步。</span><span data-lang="en">From a spoken brief to a reviewed diff.</span></h3>
+        <p>
+          <span data-lang="zh">和 GitHub Copilot、Claude Code、Cursor、Codex 或 VS Code 里的 Agent 一起改一张下载卡片。</span>
+          <span data-lang="en">Build a download card with GitHub Copilot, Claude Code, Cursor, Codex or agents in VS Code.</span>
+        </p>
+        <div class="tools vibe-tools" data-select="vibe" role="group" aria-labelledby="coding-workflow">
           <button data-mode="dictate" aria-pressed="true">
             <svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#mic"></use></svg>
             <span data-lang="zh">口述需求</span><span data-lang="en">Dictate a brief</span>
@@ -363,8 +462,8 @@
         </div>
         <div class="studio vibe-studio">
           <div class="vibe-handset">
-            <button class="phone" data-shot="combo-transfer">
-              <img width="840" height="1826" src="./assets/screenshots/pro-combo-transfer.png" alt="Trackpad and transfer" loading="lazy">
+            <button class="phone" data-shot="voice-card">
+              <img width="840" height="1826" src="./assets/screenshots/pro-voice-card.png" alt="Voice input card" loading="lazy">
             </button>
             <div class="vibe-input" aria-hidden="true">
               <svg class="glyph"><use href="./assets/ui.svg#mic"></use></svg>
@@ -417,8 +516,8 @@
           </div>
           <div class="vibe-copy" role="status">
             <p data-for="dictate">
-              <span data-lang="zh">把光标放在电脑的 Agent 输入框，用 iPhone 原生听写说出长需求。中英混合的技术术语、边界条件，边说边上屏，核对后再发送。</span>
-              <span data-lang="en">Focus the agent’s chat box on your computer. Dictate the brief on iPhone, mixing English and Chinese technical terms. Watch the text appear as you speak, then review and send.</span>
+              <span data-lang="zh">把光标放到电脑上的 Agent 输入框。轻点语音键口述长需求，停麦核对技术术语，续说边界条件，再点「发 ↵」。短指令可以<a href="#voice">按住直发</a>。</span>
+              <span data-lang="en">Focus the agent’s chat box. Tap the voice key, dictate your brief, pause to check technical terms, then add edge cases and tap Send ↵. For a quick edit, <a href="#voice">hold to talk</a>.</span>
             </p>
             <p data-for="markup" hidden>
               <span data-lang="zh">白板只抓浏览器或模拟器的单个窗口，桌面其他内容不入镜。用图钉、聚焦框、箭头和气泡标出 ①②③，一键把高清图自动贴进支持图片的对话框。</span>
@@ -429,8 +528,8 @@
               <span data-lang="en">Photograph a paper sketch and paste it into chat for a first prototype. For an error on a test device, use on-device Vision OCR to paste the log into a terminal or agent chat.</span>
             </p>
             <p data-for="ide" hidden>
-              <span data-lang="zh">把 AI 定制控台绑定到 VS Code、Cursor、Xcode 或终端，切入 150 毫秒后自动换面板。点按输入常用提示词、运行测试或格式化宏，随时打开白板和听写。离桌用无线耳麦听提示，灵动岛看状态，用 120 Hz 触控板翻看 Diff。</span>
-              <span data-lang="en">Bind an AI panel to VS Code, Cursor, Xcode or Terminal. It switches in after 150 ms. Tap a prompt, run test or format macros, or open Whiteboard and dictation. Hear alerts on your wireless headset, check Dynamic Island and scroll diffs at 120 Hz.</span>
+              <span data-lang="zh">把内置 Vibe Coding 控台绑定到 VS Code、Cursor、Xcode 或终端。切入 150 毫秒后自动换面板，点按输入常用提示词。离桌用无线耳麦听提示，灵动岛看状态，用 120 Hz 触控板翻看 Diff。</span>
+              <span data-lang="en">Bind the built-in Vibe Coding panel to VS Code, Cursor, Xcode or Terminal. It switches in after 150 ms. Tap a saved prompt, hear alerts on your wireless headset, check Dynamic Island and scroll diffs at 120 Hz.</span>
             </p>
           </div>
           <button class="preview vibe-preview" data-shot="whiteboard-paste">
@@ -511,7 +610,17 @@
                 <td class="compare-pro"><span data-lang="zh">Pro</span><span data-lang="en">Pro</span></td>
               </tr>
               <tr>
-                <td><span data-lang="zh">120Hz 原生平滑触控、连续捏合与全语种系统输入法 / 语音直输</span><span data-lang="en">120Hz smooth trackpad, pinch zoom &amp; multilingual System IME / voice</span></td>
+                <td><span data-lang="zh">120 Hz 触控、连续捏合与多语种系统输入法</span><span data-lang="en">120 Hz trackpad, pinch zoom and multilingual input</span></td>
+                <td class="compare-muted">—</td>
+                <td class="compare-pro">Pro</td>
+              </tr>
+              <tr>
+                <td><a href="#voice"><span data-lang="zh">伴侣快捷语音：长按直发，轻点编辑</span><span data-lang="en">Companion voice input: hold to talk, tap to edit</span></a></td>
+                <td class="compare-muted">—</td>
+                <td class="compare-pro">Pro</td>
+              </tr>
+              <tr>
+                <td><a href="#vibe-coding"><span data-lang="zh">内置 Vibe Coding 控台：竖屏 5×12 与横屏 12×5</span><span data-lang="en">Built-in Vibe Coding panels: 5×12 portrait and 12×5 landscape</span></a></td>
                 <td class="compare-muted">—</td>
                 <td class="compare-pro"><span data-lang="zh">Pro</span><span data-lang="en">Pro</span></td>
               </tr>
