@@ -64,7 +64,7 @@
             <span>iOS 17+</span>
           </div>
           <h1><span data-lang="zh">一部手机，<br><em>掌控整个桌面。</em></span><span data-lang="en">One phone.<br><em>Full control.</em></span></h1>
-          <p><span data-lang="zh">把 iPhone 或 iPad 变成无线键鼠、演讲激光笔和手柄。蓝牙直连，免装驱动；配合桌面伴侣，还能跨屏传文件、实时批注和定制 AI 面板。</span><span data-lang="en">Turn your iPhone or iPad into a wireless trackpad, keyboard, presenter and gamepad. Pair over Bluetooth, then add the Companion for file transfers, live markup and custom AI panels.</span></p>
+          <p><span data-lang="zh">把 iPhone 或 iPad 变成无线键鼠、演讲激光笔和手柄。蓝牙直连，免装驱动；配合桌面伴侣，还能跨屏传文件、实时批注，或<a href="#vibe-coding">用语音和白板指挥 AI 编程</a>。</span><span data-lang="en">Turn your iPhone or iPad into a wireless trackpad, keyboard, presenter and gamepad. Pair over Bluetooth. Add the Companion to transfer files, mark up your screen and <a href="#vibe-coding">guide your coding agent by voice and sketch</a>.</span></p>
           <div class="actions">
             <a class="btn btn-primary" href="#downloads"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#download"></use></svg><span data-lang="zh">下载免费桌面伴侣</span><span data-lang="en">Get free Companion</span></a>
             <a class="btn btn-secondary" href="#presenter"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#play"></use></svg><span data-lang="zh">体验互动演示</span><span data-lang="en">Try the demo</span></a>
@@ -335,6 +335,116 @@
         </div>
         <p class="fine"><span data-lang="zh">Keynote / PowerPoint → 影音演示　·　VS Code / Xcode → 编码宏　·　网页与文档 → 120 Hz 键鼠</span><span data-lang="en">Keynote / PowerPoint → Presenter　·　VS Code / Xcode → Coding macros　·　Web and documents → 120 Hz trackpad</span></p>
       </section>
+
+      <section class="theater" id="vibe-coding" data-state="dictate" aria-labelledby="vibe-title">
+        <div class="chapter"><span>07</span>Vibe Coding</div>
+        <h2 id="vibe-title"><span data-lang="zh">让手机成为你的 AI 编程副驾驶。</span><span data-lang="en">Talk to your desktop coding agent.</span></h2>
+        <p>
+          <span data-lang="zh">和 GitHub Copilot、Claude Code、Cursor、Codex 或 VS Code 里的 Agent 一起改一张下载卡片。从口述需求到看 Diff，试试这四步。</span>
+          <span data-lang="en">Build a download card with GitHub Copilot, Claude Code, Cursor, Codex or agents in VS Code. Try all four steps, from the first prompt to the final diff.</span>
+        </p>
+        <div class="tools vibe-tools" data-select="vibe" role="group" aria-labelledby="vibe-title">
+          <button data-mode="dictate" aria-pressed="true">
+            <svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#mic"></use></svg>
+            <span data-lang="zh">口述需求</span><span data-lang="en">Dictate a brief</span>
+          </button>
+          <button data-mode="markup" aria-pressed="false">
+            <svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#pen"></use></svg>
+            <span data-lang="zh">圈画 UI</span><span data-lang="en">Mark up the UI</span>
+          </button>
+          <button data-mode="vision" aria-pressed="false">
+            <svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#scan"></use></svg>
+            <span data-lang="zh">OCR / 草图</span><span data-lang="en">OCR &amp; sketches</span>
+          </button>
+          <button data-mode="ide" aria-pressed="false">
+            <svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#code"></use></svg>
+            <span data-lang="zh">IDE 控台</span><span data-lang="en">IDE controls</span>
+          </button>
+        </div>
+        <div class="studio vibe-studio">
+          <div class="vibe-handset">
+            <button class="phone" data-shot="combo-transfer">
+              <img width="840" height="1826" src="./assets/screenshots/pro-combo-transfer.png" alt="Trackpad and transfer" loading="lazy">
+            </button>
+            <div class="vibe-input" aria-hidden="true">
+              <svg class="glyph"><use href="./assets/ui.svg#mic"></use></svg>
+              <span class="vibe-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="vibe-shortcut"></span>
+            </div>
+          </div>
+          <div class="window vibe-window">
+            <div class="bar"><i></i><i></i><i></i><b>DownloadCard.tsx</b><span data-lang="zh">模拟演示</span><span data-lang="en">Simulation</span></div>
+            <div class="vibe-workspace">
+              <div class="vibe-chat">
+                <strong>
+                  <svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#spark"></use></svg>Coding Agent
+                  <small class="vibe-sim"><span data-lang="zh">示例</span><span data-lang="en">Demo</span></small>
+                  <button class="vibe-sketch-toggle" aria-pressed="false" hidden>
+                    <svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#image"></use></svg>
+                    <span data-lang="zh">看草图</span><span data-lang="en">Sketch</span>
+                  </button>
+                </strong>
+                <div class="vibe-request">
+                  <div class="vibe-attachment" aria-hidden="true" hidden>
+                    <b>BT Devices Pro</b>
+                    <span><span data-lang="zh">下载伴侣</span><span data-lang="en">Download</span></span>
+                    <i>1</i><i>2</i><i>3</i>
+                  </div>
+                  <code class="vibe-log" hidden>TypeError: Cannot read properties of undefined (reading 'url')<br>at DownloadCard.tsx:18</code>
+                  <svg class="vibe-sketch" viewBox="0 0 240 72" aria-hidden="true" hidden>
+                    <g fill="none" stroke="#364760" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M9 10Q114 6 230 9L229 63 10 61Z M23 29l78 -2 M24 43l51 1"/>
+                      <path d="M141 23l72-2 1 28-73 1z M150 36l34-1m14-6v12m-6-6 6 7 6-7"/>
+                    </g>
+                  </svg>
+                  <span class="vibe-prompt"></span>
+                </div>
+                <div class="vibe-answer"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#spark"></use></svg><span></span></div>
+              </div>
+              <div class="vibe-editor">
+                <div class="vibe-filename"><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#code"></use></svg> Diff <span>·</span> DownloadCard.tsx</div>
+                <div class="vibe-diff"><code></code><code></code></div>
+                <div class="vibe-output">
+                  <div class="vibe-card">
+                    <b>BT Devices Pro</b>
+                    <span class="vibe-download"><span data-lang="zh">下载伴侣</span><span data-lang="en">Download Companion</span> ↓</span>
+                    <span class="vibe-soon" hidden><span data-lang="zh">即将推出</span><span data-lang="en">Coming soon</span></span>
+                  </div>
+                  <code class="vibe-test">$ npm test<br>✓ DownloadCard<br>✓ No release yet</code>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="vibe-copy" role="status">
+            <p data-for="dictate">
+              <span data-lang="zh">把光标放在电脑的 Agent 输入框，用 iPhone 原生听写说出长需求。中英混合的技术术语、边界条件，边说边上屏，核对后再发送。</span>
+              <span data-lang="en">Focus the agent’s chat box on your computer. Dictate the brief on iPhone, mixing English and Chinese technical terms. Watch the text appear as you speak, then review and send.</span>
+            </p>
+            <p data-for="markup" hidden>
+              <span data-lang="zh">白板只抓浏览器或模拟器的单个窗口，桌面其他内容不入镜。用图钉、聚焦框、箭头和气泡标出 ①②③，一键把高清图自动贴进支持图片的对话框。</span>
+              <span data-lang="en">Capture just the browser or simulator window in Whiteboard. Pin, frame and annotate the changes with arrows and notes. Paste the full-resolution image into a chat that accepts images.</span>
+            </p>
+            <p data-for="vision" hidden>
+              <span data-lang="zh">拍下纸上草图，直接贴图让 Agent 搭原型。遇到另一台测试机报错，用手机端 Vision OCR 提取日志，把文字贴进终端或对话框，不用逐行抄。</span>
+              <span data-lang="en">Photograph a paper sketch and paste it into chat for a first prototype. For an error on a test device, use on-device Vision OCR to paste the log into a terminal or agent chat.</span>
+            </p>
+            <p data-for="ide" hidden>
+              <span data-lang="zh">把 AI 定制控台绑定到 VS Code、Cursor、Xcode 或终端，切入 150 毫秒后自动换面板。点按输入常用提示词、运行测试或格式化宏，随时打开白板和听写。离桌用无线耳麦听提示，灵动岛看状态，用 120 Hz 触控板翻看 Diff。</span>
+              <span data-lang="en">Bind an AI panel to VS Code, Cursor, Xcode or Terminal. It switches in after 150 ms. Tap a prompt, run test or format macros, or open Whiteboard and dictation. Hear alerts on your wireless headset, check Dynamic Island and scroll diffs at 120 Hz.</span>
+            </p>
+          </div>
+          <button class="preview vibe-preview" data-shot="whiteboard-paste">
+            <img src="./assets/screenshots/desktop-mac-whiteboard-paste.png" width="70" height="42" loading="lazy" alt="">
+            <span data-lang="zh">查看 Mac 实拍</span><span data-lang="en">View Mac capture</span>
+            <svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#expand"></use></svg>
+          </button>
+        </div>
+        <p class="fine">
+          <span data-lang="zh">本页仅模拟，不录音、不调用 AI。使用伴侣时，手机与电脑间的局域网传输已加密；发送给 Agent 后，内容由所选服务按其政策处理。</span>
+          <span data-lang="en">This demo doesn’t record audio or contact AI. The Companion encrypts local transfers between phone and computer. Once you send a prompt, your agent’s data policy applies.</span>
+        </p>
+      </section>
+
       <section class="extras grid-3">
         <article><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#headset"></use></svg><h3><span data-lang="zh">耳机和麦克风，一起无线。</span><span data-lang="en">Two-way wireless audio.</span></h3><p><span data-lang="zh">全双工听音与通话，灵动岛查看状态。断线 7 秒后，电脑自动还原默认音频设备。</span><span data-lang="en">Listen and speak in full duplex. Check Dynamic Island for status. Your computer restores its audio devices seven seconds after disconnecting.</span></p></article>
         <article><svg class="glyph" aria-hidden="true"><use href="./assets/ui.svg#trackpad"></use></svg><h3><span data-lang="zh">120 Hz，跟手也跟口。</span><span data-lang="en">120 Hz touch. Native voice.</span></h3><p><span data-lang="zh">双指捏合，连续缩放。用熟悉的系统输入法打字，或用语音把任意语言送到电脑光标处。</span><span data-lang="en">Pinch smoothly to zoom. Use your native keyboard or dictate in your language, right at the desktop cursor.</span></p></article>

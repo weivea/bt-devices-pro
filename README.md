@@ -25,6 +25,8 @@ The [home page](./index.html) pairs public iPhone and Mac [screenshots](./assets
 
 Preview with `python3 -m http.server 8000 --bind 127.0.0.1` and open `http://127.0.0.1:8000/index.html?lang=en`. No build or CDN is needed. Homepage styles and interactions live in [home.css](./home.css) and [demos.js](./demos.js); release links and language/theme controls are shared via [i18n.js](./i18n.js).
 
+[Vibe Coding](./index.html?lang=en#vibe-coding) follows a download card from a dictated brief to UI feedback, an OCR error report and a test review. Select any step to replay it, or switch between OCR and a paper sketch in step three. The chat, diff and test output are illustrative; the page never accesses your microphone, camera or IDE.
+
 ### Free Desktop Companions
 
 | Platform | Requirements | Distribution Artifacts | Notes |
@@ -56,6 +58,8 @@ Every release includes a `SHA256SUMS.txt` manifest so you can verify file integr
 [首页](./index.html) 将可公开的 iPhone 和 Mac [截图](./assets/screenshots/) 与本地模拟演示配对展示。[演讲画布](https://weivea.github.io/bt-devices-pro/#presenter) 支持鼠标、触屏和方向键，空格控制落笔与抬笔。演示不会实际配对设备、传输文件或调用 AI 服务。
 
 运行 `python3 -m http.server 8000 --bind 127.0.0.1` 后访问 `http://127.0.0.1:8000/index.html?lang=zh`，无需构建或 CDN。首页样式与交互分别位于 [home.css](./home.css) 和 [demos.js](./demos.js)，下载链接与语言、主题控制共用 [i18n.js](./i18n.js)。
+
+[Vibe Coding](./index.html?lang=zh#vibe-coding) 以一张下载卡片为例，演示口述需求、圈画 UI、OCR 提取报错和切回 IDE 检查测试结果。点选任一步即可重播，第三步还可切换到纸上草图。对话、Diff 与测试输出均为示例，网页不会访问麦克风、摄像头或 IDE。
 
 ### 免费桌面伴侣一览
 

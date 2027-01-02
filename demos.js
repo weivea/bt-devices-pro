@@ -288,7 +288,92 @@
   }
   autoplay.onclick = () => play(autoplay.getAttribute('aria-pressed') !== 'true');
 
-  const actions = { showcase, links, transfer, presenter: present, board, agent, switcher: switchApp };
+  const vibeStage = $('#vibe-coding');
+  const workflows = {
+    dictate: {
+      shot: 'combo-transfer', icon: 'mic', shortcut: '',
+      brief: ['做一张下载卡片。|桌面用 Flex 横排，|窄屏把按钮移到标题下面，|不要横向滚动。',
+              'Build a download card. |Use flexbox on desktop. |On narrow screens, stack the button |below the title without horizontal scrolling.'],
+      reply: ['窄屏改用纵向布局，桌面保持横排。', 'I’ll stack the controls on small screens and keep the desktop layout.'],
+      diff: ['flex-direction: row;', 'flex-direction: column;']
+    },
+    markup: {
+      shot: 'whiteboard', icon: 'pen', shortcut: '⌘ V',
+      brief: ['按图改：① 加大标题，② 按钮上移，③ 留白加倍。', 'Follow the pins: ① larger title, ② raise the button, ③ double the spacing.'],
+      reply: ['标题放大，按钮垂直居中，间距调到 16 px。', 'Larger title, centered button and a 16 px gap.'],
+      diff: ['gap: 8px;', 'gap: 16px;']
+    },
+    vision: {
+      shot: 'combo-transfer', icon: 'scan', shortcut: 'Vision OCR',
+      brief: ['测试机报错。还没发布版本时，显示「即将推出」。', 'From the test device. Show “Coming soon” if there’s no release yet.'],
+      reply: ['先检查版本是否存在，再读取下载地址。', 'I’ll check for a release before reading its URL.'],
+      diff: ['href={release.url}', 'if (!release) return <Soon />;']
+    },
+    sketch: {
+      shot: 'combo-transfer', icon: 'image', shortcut: '⌘ V',
+      brief: ['照这张草图搭一个下载卡片。', 'Turn this paper sketch into a download card.'],
+      reply: ['标题在左，下载按钮在右。', 'Title on the left, download button on the right.'],
+      diff: ['<Placeholder />', '<DownloadCard />']
+    },
+    ide: {
+      shot: 'agent-theme', icon: 'headset', shortcut: '150 ms',
+      brief: ['跑一下卡片单测，给我看 Diff。先别提交。', 'Run the card tests and show me the diff. Don’t commit yet.'],
+      reply: ['补了空版本用例。测试通过，等你确认。', 'Added a missing-release test. Tests passed. Ready for review.'],
+      diff: ['it.todo("no release")', 'it("no release", checkSoon)']
+    }
+  };
+
+  const sketchToggle = $('.vibe-sketch-toggle');
+  const currentWorkflow = () => sketchToggle.getAttribute('aria-pressed') === 'true' ? 'sketch' : vibeStage.dataset.state;
+  sketchToggle.onclick = () => vibe(currentWorkflow() === 'sketch' ? 'vision' : 'sketch');
+
+  function vibe(mode, animate = true) {
+    const step = workflows[mode];
+    const ocr = mode === 'vision';
+    const sketch = mode === 'sketch';
+    sketchToggle.hidden = !ocr && !sketch;
+    sketchToggle.setAttribute('aria-pressed', sketch);
+    $('.vibe-attachment').hidden = mode !== 'markup';
+    $('.vibe-sketch').toggleAttribute('hidden', !sketch);
+    $('.vibe-log').hidden = !ocr;
+    $('.vibe-soon').hidden = !ocr;
+    $('.vibe-download').hidden = ocr;
+    changeShot('#vibe-coding .phone', step.shot);
+    $('.vibe-input use').setAttribute('href', `./assets/ui.svg#${step.icon}`);
+    $('.vibe-shortcut').textContent = step.shortcut;
+    vibeStage.querySelectorAll('[data-for]').forEach(item => item.hidden = item.dataset.for !== vibeStage.dataset.state);
+    $('.vibe-answer span').textContent = t(...step.reply);
+    $('.vibe-diff code:first-child').textContent = `− ${step.diff[0]}`;
+    $('.vibe-diff code:last-child').textContent = `+ ${step.diff[1]}`;
+
+    // Reserve the full message width while dictation appears phrase by phrase.
+    const chunks = t(...step.brief).split('|').map(text => {
+      const part = document.createElement('span');
+      part.textContent = text;
+      return part;
+    });
+    $('.vibe-prompt').replaceChildren(...chunks);
+    const sequence = [...chunks, $('.vibe-answer'), $('.vibe-diff'), $('.vibe-output')];
+    const attachment = $('.vibe-request > :is(.vibe-attachment, .vibe-sketch, .vibe-log):not([hidden])');
+    if (attachment) sequence.unshift(attachment);
+    sequence.forEach((element, index) => {
+      element.getAnimations().forEach(animation => animation.cancel());
+      if (!animate || reduced.matches) return;
+      const start = element === attachment ? { opacity: 0, transform: 'translateX(-20px) scale(.92)' } : { opacity: 0 };
+      element.animate([start, { opacity: 1, transform: 'none' }], {
+        delay: 120 + index * 270, duration: 260, fill: 'backwards'
+      });
+    });
+    if (animate && !reduced.matches) {
+      motion($('.vibe-input'), [{ opacity: 0 }, { opacity: 1 }]);
+      $('.vibe-wave').getAnimations({ subtree: true }).forEach(animation => {
+        animation.currentTime = 0;
+        animation.play();
+      });
+    }
+  }
+
+  const actions = { showcase, links, transfer, presenter: present, board, agent, switcher: switchApp, vibe };
   function select(name, mode) {
     const group = $(`[data-select="${name}"]`);
     group.closest('[data-state]').dataset.state = mode;
@@ -329,6 +414,7 @@
     transfer($('#transfer').dataset.state, false);
     agent($('#agent').dataset.state, false);
     switchApp(switcher.dataset.state, false);
+    vibe(currentWorkflow(), false);
   }
   new MutationObserver(translate).observe(document.documentElement, { attributes: true, attributeFilter: ['data-lang'] });
   translate();
@@ -337,10 +423,11 @@
     const observer = new IntersectionObserver(entries => {
       entries.forEach(entry => {
         if (!entry.isIntersecting) return;
-        entry.target.classList.add('enter');
+        if (entry.target.classList.contains('vibe-chat')) vibe(currentWorkflow());
+        else entry.target.classList.add('enter');
         observer.unobserve(entry.target);
       });
     }, { rootMargin: '0px 0px 45px' });
-    document.querySelectorAll('.story, .theater, .extras, .section').forEach(section => observer.observe(section));
+    document.querySelectorAll('.story, .theater, .extras, .section, .vibe-chat').forEach(section => observer.observe(section));
   }
 })();

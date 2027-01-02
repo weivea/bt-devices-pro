@@ -306,6 +306,139 @@ main button, dialog button { font: inherit; color: inherit; padding: 0; border: 
 #autoplay[aria-pressed="true"] .glyph:first-child, #autoplay[aria-pressed="false"] .glyph:nth-child(2) { display: none; }
 .capsule { position: absolute; z-index: 2; width: max-content; max-width: 110%; padding: .7em 1.1em; top: 9%; font-size: clamp(11px,1.22cqw,15px); font-weight: 650; line-height: 1.3; border-radius: 2.4em; background: linear-gradient(120deg,#812bd2,#733ce6); color: white; border: 1px solid #ffffff60; box-shadow: 0 6px 20px #4619a567; pointer-events: none; opacity: 0; }
 
+/* Vibe Coding */
+.vibe-tools { margin: 26px auto 18px; }
+.vibe-studio {
+  display: grid;
+  grid-template-columns: 22% minmax(0, 1fr);
+  grid-template-areas: 'phone editor' 'preview copy';
+  gap: 26px 5%;
+  align-items: center;
+  padding: 3% 4%;
+  text-align: left;
+}
+.vibe-handset { grid-area: phone; position: relative; width: 85%; justify-self: center; }
+.vibe-input {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: .7em;
+  top: 39%;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  padding: .75em 1.1em;
+  font-size: clamp(11px, 1.32cqw, 16px);
+  font-weight: 600;
+  background: #155dda;
+  color: white;
+  border: 1px solid #8dbeff;
+  border-radius: 2em;
+  box-shadow: 0 4px 28px #0064ff52;
+  pointer-events: none;
+}
+.vibe-wave { display: flex; gap: .22em; align-items: center; height: 1.8em; }
+.vibe-wave i { width: .19em; height: 45%; background: white; border-radius: 1em; }
+.vibe-wave i:nth-child(even) { height: 90%; animation-delay: -.3s; }
+.vibe-wave i:nth-child(3n) { height: 65%; animation-delay: -.5s; }
+@media (prefers-reduced-motion: no-preference) {
+  .vibe-wave i { animation: voice .45s ease-in-out 6 alternate paused; }
+  @keyframes voice { to { transform: scaleY(.25); } }
+}
+.vibe-window { grid-area: editor; border-radius: 18px; color: #eff4ff; background: #101725; text-align: left; font-size: clamp(14px, 1.45cqw, 17px); }
+.vibe-window .bar { background: #1b2434; color: #ccdaef; font-size: .8em; }
+.vibe-window .bar b { margin-right: 0; }
+.vibe-window .bar span, .vibe-sim { color: #f7d59e; }
+.vibe-sim { display: none; }
+.vibe-workspace { display: grid; grid-template-columns: 1fr 1fr; min-height: max(22em, 31cqw); }
+.vibe-chat, .vibe-editor { min-width: 0; padding: 1.4em; display: flex; flex-direction: column; gap: 1.15em; }
+.vibe-chat strong, .vibe-answer, .vibe-filename { display: flex; align-items: center; gap: .65em; }
+.vibe-chat .glyph { color: #a1c6ff; }
+.vibe-request { background: #203662; border-radius: 1.1em 1.1em .25em 1.1em; margin-left: 6%; padding: .85em 1em; }
+.vibe-answer { align-items: flex-start; color: #dbe6f8; }
+.vibe-answer .glyph { margin-top: .2em; }
+.vibe-window code { display: block; padding: .5em .7em; border: 0; border-radius: 6px; font-size: .84em; white-space: pre-wrap; overflow-wrap: anywhere; }
+.vibe-window .vibe-log { background: #131e32; color: #ffb3ad; margin-bottom: .7em; }
+.vibe-attachment { position: relative; background: #fff; color: #0f1b36; padding: .8em 1em; margin: .35em 0 1em; border-radius: .5em; font-size: .84em; }
+.vibe-attachment > span { display: block; width: fit-content; background: #1953be; color: white; margin-top: .6em; padding: .25em .7em; border-radius: 2em; font-size: .78em; }
+.vibe-attachment b { outline: 2px solid #ed514a; outline-offset: .15em; border-radius: .1em; }
+.vibe-attachment i { position: absolute; display: grid; place-content: center; left: -.65em; top: -.65em; width: 1.55em; height: 1.55em; background: #d93241; color: white; border-radius: 50%; font-style: normal; }
+.vibe-attachment i:nth-of-type(2) { top: 70%; }
+.vibe-attachment i:nth-of-type(3) { top: 39%; left: auto; right: 12%; }
+.vibe-editor { background: #0a101d; }
+.vibe-filename { font: 500 .84em var(--font-mono); color: #c4cfdf; }
+.vibe-filename .glyph { color: #efcc88; }
+.vibe-diff code:first-child { background: #351e30; color: #ffafb5; margin-bottom: 5px; }
+.vibe-diff code:last-child, .vibe-test { background: #12352d; color: #99f4c0; }
+.vibe-output { margin-block: auto; }
+.vibe-card { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 1.2em; background: linear-gradient(120deg,#16315a,#315396); border: 1px solid #ffffff25; border-radius: .85em; }
+.vibe-card > span { background: #fff; color: #1647a6; padding: .55em .85em; border-radius: 20px; font-weight: 600; font-size: .79em; }
+[data-state="markup"] .vibe-card { gap: 16px; }
+[data-state="markup"] .vibe-card b { font-size: 1.3em; }
+.vibe-card .vibe-soon { color: #404c66; background: #d4dfef; }
+.vibe-sketch-toggle { display: flex; align-items: center; gap: .4em; margin-left: auto; font-size: .85em; padding: .35em .75em; background: #203662; border: 1px solid #5377af; border-radius: 2em; }
+.vibe-sketch-toggle[aria-pressed="true"] { background: #155dda; color: white; }
+.vibe-sketch-toggle:hover { transform: translateY(-1px); }
+.vibe-sketch { display: block; width: 100%; max-height: 5.6em; margin-bottom: .7em; border-radius: .5em; background: repeating-linear-gradient(#faf6ed 0 13px,#ccd9e9 13px 14px); }
+.vibe-test { line-height: 2; }
+#vibe-coding:not([data-state="dictate"]) .vibe-wave,
+#vibe-coding:not([data-state="ide"]) .vibe-test,
+[data-state="ide"] .vibe-card, .vibe-shortcut:empty { display: none; }
+.vibe-copy { grid-area: copy; display: grid; font-size: .95rem; }
+.vibe-copy p { grid-area: 1 / 1; align-self: center; }
+.vibe-copy p[hidden] { display: block !important; visibility: hidden; }
+.vibe-preview { grid-area: preview; justify-self: center; }
+.vibe-preview img { object-fit: contain; height: auto; }
+@media (max-width: 940px) {
+  .vibe-studio { padding: 22px; gap: 22px 4%; }
+  .vibe-handset { width: 100%; }
+  .vibe-chat, .vibe-editor { padding: 1em; gap: .8em; }
+  .vibe-window { font-size: 13px; }
+  .vibe-preview { flex-direction: column; padding: 8px; }
+  .vibe-preview .glyph { display: none; }
+  .vibe-input { padding: .65em .85em; }
+  .vibe-copy { font-size: .87rem; }
+}
+@media (max-width: 720px) {
+  .vibe-studio {
+    padding: 14px;
+    grid-template-areas: 'phone editor' 'diff diff' 'copy copy' 'preview preview';
+    grid-template-columns: 28% minmax(0, 1fr);
+    gap: 14px 4%;
+  }
+  .vibe-tools { display: grid; grid-template-columns: 1fr 1fr; margin-block: 18px 14px; }
+  .tools.vibe-tools button { flex-direction: row; font-size: .8rem; padding-block: 11px; }
+  .vibe-handset { max-width: 140px; }
+  .vibe-window, .vibe-workspace { display: contents; }
+  .vibe-window .bar { display: none; }
+  .vibe-chat, .vibe-editor { border-radius: 14px; padding: 1em; gap: .75em; }
+  .vibe-chat { grid-area: editor; background: #101725; line-height: 1.48; justify-content: center; min-height: 19em; }
+  .vibe-chat strong { flex-wrap: wrap; font-size: .95em; }
+  .vibe-request { margin: 0; padding: .75em; }
+  .vibe-sketch-toggle { padding: .45em .6em; }
+  .vibe-sketch-toggle .glyph { display: none; }
+  .vibe-log { font-size: .8em; }
+  .vibe-editor { grid-area: diff; }
+  .vibe-output { min-height: 6.6em; display: grid; align-items: center; }
+  .vibe-copy p { font-size: .86rem; }
+  .vibe-copy p[hidden] { display: none !important; }
+  .vibe-input { gap: .45em; font-size: 10px; }
+  #vibe-coding:not([data-state="vision"]) .vibe-sim { display: inline; margin-left: auto; }
+  .vibe-preview { flex-direction: row; }
+  .vibe-preview .glyph { display: block; }
+  .vibe-preview img { width: 56px; }
+}
+@media (max-width: 460px) {
+  [data-state="dictate"] .vibe-card { flex-direction: column; align-items: flex-start; padding: .8em 1em; }
+  .vibe-input { font-size: 9px; padding-inline: .7em; }
+  .vibe-chat { padding: .85em; }
+  .vibe-chat strong { gap: .45em; }
+}
+@media (max-width: 370px) {
+  .vibe-chat strong > .glyph, .vibe-input .glyph { display: none; }
+  .vibe-chat { font-size: 12px; }
+}
+
 /* Comparison and downloads */
 .extras article { background: linear-gradient(145deg, var(--tint),var(--surface)); padding: 28px; border-radius: 24px; border: 1px solid var(--border); }
 .extras .glyph { width: 32px; height: 32px; color: var(--accent); margin-bottom: 24px; }
