@@ -57,8 +57,8 @@
           <span data-lang="en">App Privacy: Data Not Collected</span>
         </span>
         <span class="badge badge-blue">
-          <span data-lang="zh">更新于 2026 年 12 月</span>
-          <span data-lang="en">Updated Dec 2026</span>
+          <span data-lang="zh">更新于 2027 年 1 月</span>
+          <span data-lang="en">Updated Jan 2027</span>
         </span>
       </div>
       <h1>
@@ -99,8 +99,8 @@
           <span data-lang="en"><strong>Zero Third-Party SDKs</strong>: Built exclusively on native Apple frameworks with <code>NSPrivacyTracking</code> explicitly set to <code>false</code>.</span>
         </li>
         <li>
-          <span data-lang="zh"><strong>只读 App Store 版本更新检测</strong>：应用仅向 Apple 官方 App Store Lookup 接口（<code>https://itunes.apple.com/lookup</code>）发送只读版本号与更新日志查询（每 24 小时最多自动检查一次，或在你手动点击「检查更新」时触发），仅传递应用 Bundle ID 与商店地区代码，绝不上传任何设备标识或个人数据。</span>
-          <span data-lang="en"><strong>Read-Only App Store Update Check</strong>: The app queries Apple's official App Store Lookup endpoint (<code>https://itunes.apple.com/lookup</code>) at most once every 24 hours automatically or when you manually tap Check for Updates, requesting read-only version &amp; release notes using only the app Bundle ID and storefront country code — never any device identifier or personal data.</span>
+          <span data-lang="zh"><strong>只读官方版本更新检测</strong>：iOS 端仅向 Apple 官方 App Store Lookup 接口（<code>https://itunes.apple.com/lookup</code>）发送只读版本号查询；桌面伴侣端仅从官方静态发布页拉取只读且带 ECDSA P-256 签名的 <code>companion-latest.json</code> 清单（每 24 小时最多自动检查一次，或在你手动点击「检查更新」时触发），均绝不上传任何设备标识或个人数据。</span>
+          <span data-lang="en"><strong>Read-Only Official Update Checks</strong>: The iOS app queries Apple's official App Store Lookup endpoint (<code>https://itunes.apple.com/lookup</code>), and Desktop Companions fetch only a read-only ECDSA P-256 signed static <code>companion-latest.json</code> manifest from official release mirrors (at most once every 24 hours automatically or when you manually click Check for Updates) — never sending any device identifier or personal data.</span>
         </li>
       </ul>
 
@@ -159,8 +159,18 @@
                 <code>NSMicrophoneUsageDescription</code>
               </td>
               <td>
-                <span data-lang="zh">仅在你主动开启无线麦克风桥接、录制语音备忘或录视频发往电脑时使用，且受桌面端「允许手机端接管音频」总开关双重门控；开启期间会在灵动岛/锁屏清晰提示，关闭或断线后立即停止，绝不静默采集。</span>
-                <span data-lang="en">Active only when you enable the Wireless Microphone bridge, record a voice memo, or capture video for your computer, additionally gated by the desktop host's master audio switch. Live Activity clearly indicates active audio; never records passively.</span>
+                <span data-lang="zh">仅在你主动开启无线麦克风桥接、语音听写直输、录制语音备忘或录视频发往电脑时使用；无线麦克风桥接另受桌面端「允许手机端接管音频」总开关双重门控，开启期间会在灵动岛/锁屏清晰提示，关闭或断线后立即停止，绝不静默采集。</span>
+                <span data-lang="en">Active only when you enable the Wireless Microphone bridge, trigger voice dictation, record a voice memo, or capture video for your computer. Wireless mic bridging is additionally gated by the desktop host's master audio switch with clear Live Activity indication; never records passively.</span>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong><span data-lang="zh">语音识别</span><span data-lang="en">Speech Recognition</span></strong><br>
+                <code>NSSpeechRecognitionUsageDescription</code>
+              </td>
+              <td>
+                <span data-lang="zh">仅在你主动点击或长按 Pro 伴侣「语音输入」组件时使用 Apple 系统语音识别（iOS 26+ 优先端侧 <code>SpeechAnalyzer</code>，iOS 17–18 优先开启 <code>requiresOnDeviceRecognition</code> 端侧模式）将口述文字自动加标点并经加密本地伴侣通道发送至你的电脑光标处；绝不上传至任何开发者服务器，也不保存语音录音或转写历史。</span>
+                <span data-lang="en">Used strictly when you tap or hold the optional Pro Companion Voice Dictation widget to transcribe and punctuate speech via Apple system speech frameworks (prioritizing on-device <code>SpeechAnalyzer</code> on iOS 26+ and <code>requiresOnDeviceRecognition</code> on iOS 17–18) before sending text over your encrypted local Companion link. Never uploaded to developer servers and no voice recordings or transcripts are stored.</span>
               </td>
             </tr>
             <tr>
